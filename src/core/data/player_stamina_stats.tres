@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="StaminaStats" format=3 uid="uid://cdhg8t6u07cru"]
+
+[ext_resource type="Script" uid="uid://b4jh8utxx4gae" path="res://src/core/data/stamina_stats.gd" id="1_yx70w"]
+
+[resource]
+script = ExtResource("1_yx70w")
+metadata/_custom_type_script = "uid://b4jh8utxx4gae"

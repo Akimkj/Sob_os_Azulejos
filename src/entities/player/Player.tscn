@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://uxthnwhxqf1e"]
+
+[ext_resource type="Script" uid="uid://cme6pio1mjt2p" path="res://src/components/movement_component.gd" id="1_awdo7"]
+[ext_resource type="Script" uid="uid://c477p5r6r2e54" path="res://src/entities/player/player.gd" id="1_vna0p"]
+[ext_resource type="Script" uid="uid://bo0bjuf7m1h8j" path="res://src/components/stamina_component.gd" id="2_vna0p"]
+[ext_resource type="Resource" uid="uid://bfglfgmowfiej" path="res://src/core/data/player_movement_stats.tres" id="3_5ow34"]
+[ext_resource type="Resource" uid="uid://cdhg8t6u07cru" path="res://src/core/data/player_stamina_stats.tres" id="5_lvau8"]
+[ext_resource type="Texture2D" uid="uid://cpr2av8mg0y3g" path="res://icon.svg" id="6_gc66i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gc66i"]
+size = Vector2(66, 68)
+
+[node name="Player" type="CharacterBody2D" unique_id=566876542]
+script = ExtResource("1_vna0p")
+
+[node name="MovementComponent" type="Node" parent="." unique_id=1845176347 node_paths=PackedStringArray("body")]
+script = ExtResource("1_awdo7")
+body = NodePath("..")
+stats = ExtResource("3_5ow34")
+
+[node name="StaminaComponent" type="Node" parent="." unique_id=2147103684]
+script = ExtResource("2_vna0p")
+stats = ExtResource("5_lvau8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=405112258]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_gc66i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2033390338]
+shape = SubResource("RectangleShape2D_gc66i")
+debug_color = Color(0.91764706, 0.2, 0.5137255, 1)

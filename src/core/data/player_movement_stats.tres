@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="CharacterMovementStats" format=3 uid="uid://bfglfgmowfiej"]
+
+[ext_resource type="Script" uid="uid://d3lgyo8cag2l0" path="res://src/core/data/character_movement_stats.gd" id="1_4ex2t"]
+
+[resource]
+script = ExtResource("1_4ex2t")
+metadata/_custom_type_script = "uid://d3lgyo8cag2l0"
