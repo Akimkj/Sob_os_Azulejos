@@ -1,0 +1,18 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.translation
+
+# Mono/C# 
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exportação 
+export_presets.cfg
+
+# Builds exportadas
+/build/
+*.exe
+*.pck
+*.zip
