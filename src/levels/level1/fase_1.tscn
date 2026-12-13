@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://c47b7cuna7hee" path="res://src/assets/tilesets/fase_1/arvore_frente3.png" id="5_c04df"]
 [ext_resource type="Texture2D" uid="uid://deh1gyferkdva" path="res://src/assets/tilesets/fase_1/lampiao.png" id="6_t64nq"]
 [ext_resource type="Texture2D" uid="uid://2nh0mhf3n68h" path="res://src/assets/tilesets/fase_1/telhado.png" id="7_nicoi"]
+[ext_resource type="PackedScene" uid="uid://2y6ph4uxlnyy" path="res://src/entities/interactables/document/interactable_document.tscn" id="8_8hivq"]
+[ext_resource type="PackedScene" uid="uid://bia1tkmjwflv3" path="res://src/entities/interactables/hiding_spot/hiding_spot.tscn" id="9_rwvum"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
 size = Vector2(257, 176)
@@ -194,3 +196,9 @@ texture = ExtResource("6_t64nq")
 z_index = 2
 position = Vector2(160, -605)
 texture = ExtResource("7_nicoi")
+
+[node name="InteractableDocument" parent="." unique_id=35451708 instance=ExtResource("8_8hivq")]
+position = Vector2(180, -52)
+
+[node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("9_rwvum")]
+position = Vector2(196, 66)
