@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://msqmshi6h8jp"
-path="res://.godot/imported/detetive_idle_4_direcoes_4_quadros.png-224217a9f7502e321ea45c3fc6674924.ctex"
+uid="uid://mbnlqnccrckb"
+path="res://.godot/imported/player_walk_4_direcoes_4_quadros.png-da62eb2ad4b57d38a94dc6c8f66742bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/characters/detective/idle/detetive_idle_4_direcoes_4_quadros.png"
-dest_files=["res://.godot/imported/detetive_idle_4_direcoes_4_quadros.png-224217a9f7502e321ea45c3fc6674924.ctex"]
+source_file="res://src/assets/player/walk/player_walk_4_direcoes_4_quadros.png"
+dest_files=["res://.godot/imported/player_walk_4_direcoes_4_quadros.png-da62eb2ad4b57d38a94dc6c8f66742bf.ctex"]
 
 [params]
 

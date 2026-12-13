@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b278ms5o1ma15"
-path="res://.godot/imported/detetive_run_4_direcoes_4_quadros.png-2ee86debeeeff3afa39ce45e7a407c87.ctex"
+path="res://.godot/imported/player_run_4_direcoes_4_quadros.png-ea20748d917a947e7d4c7a661c6853df.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/characters/detective/run/detetive_run_4_direcoes_4_quadros.png"
-dest_files=["res://.godot/imported/detetive_run_4_direcoes_4_quadros.png-2ee86debeeeff3afa39ce45e7a407c87.ctex"]
+source_file="res://src/assets/player/run/player_run_4_direcoes_4_quadros.png"
+dest_files=["res://.godot/imported/player_run_4_direcoes_4_quadros.png-ea20748d917a947e7d4c7a661c6853df.ctex"]
 
 [params]
 
