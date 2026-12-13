@@ -9,9 +9,10 @@
 [ext_resource type="Texture2D" uid="uid://b278ms5o1ma15" path="res://src/assets/player/run/player_run_4_direcoes_4_quadros.png" id="7_4niw5"]
 [ext_resource type="Texture2D" uid="uid://mbnlqnccrckb" path="res://src/assets/player/walk/player_walk_4_direcoes_4_quadros.png" id="8_7dorl"]
 [ext_resource type="Script" uid="uid://cuhkmaxcvx1x4" path="res://src/components/animation_component.gd" id="9_4niw5"]
+[ext_resource type="Script" uid="uid://fgwscnn7b2rr" path="res://src/components/interaction_component.gd" id="10_7dorl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dorl"]
-size = Vector2(96, 169)
+size = Vector2(66, 116)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wjetm"]
 atlas = ExtResource("6_3g2ip")
@@ -412,6 +413,9 @@ animations = [{
 "speed": 8.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78l16"]
+size = Vector2(66, 116)
+
 [node name="Player" type="CharacterBody2D" unique_id=566876542]
 script = ExtResource("1_vna0p")
 
@@ -425,15 +429,23 @@ script = ExtResource("2_vna0p")
 stats = ExtResource("5_lvau8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2033390338]
-position = Vector2(1, 1.5)
 shape = SubResource("RectangleShape2D_7dorl")
 debug_color = Color(0.91764706, 0.2, 0.5137255, 1)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=296376425]
-scale = Vector2(0.3, 0.3)
+scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_gc66i")
 animation = &"walk_right"
 
 [node name="AnimationComponent" type="Node" parent="." unique_id=1814313117 node_paths=PackedStringArray("sprite")]
 script = ExtResource("9_4niw5")
 sprite = NodePath("../AnimatedSprite2D")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1819000197]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=592869455]
+shape = SubResource("RectangleShape2D_78l16")
+
+[node name="InteractionComponent" type="Node" parent="." unique_id=1546272074 node_paths=PackedStringArray("detection_area")]
+script = ExtResource("10_7dorl")
+detection_area = NodePath("../InteractionArea")

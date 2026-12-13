@@ -7,17 +7,26 @@ signal stamina_restored
 
 var _input_direction: Vector2 = Vector2.ZERO
 var _is_running: bool = false
+var _is_reading: bool = false
 
 @onready var _movement_component: MovementComponent = $MovementComponent
 @onready var _stamina_component: StaminaComponent = $StaminaComponent
 @onready var _animation_component: AnimationComponent = $AnimationComponent
+@onready var _interaction_component: InteractionComponent = $InteractionComponent
 
 func _ready() -> void:
 	_stamina_component.stamina_changed.connect(_on_stamina_component_stamina_changed)
 	_stamina_component.stamina_depleted.connect(_on_stamina_component_stamina_depleted)
 	_stamina_component.stamina_restored.connect(_on_stamina_component_stamina_restored)
+	EventBus.document_interacted.connect(_on_document_interacted)
+	EventBus.reading_screen_closed.connect(_on_reading_screen_closed)
 
 func _physics_process(delta: float) -> void:
+	if _is_reading:
+		velocity = Vector2.ZERO
+		_animation_component.update(Vector2.ZERO, "idle")
+		return
+
 	_input_direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	_update_stamina_state(delta)
 	var current_speed: float = _movement_component.stats.run_speed if _is_running else _movement_component.stats.move_speed
@@ -32,12 +41,25 @@ func _update_stamina_state(delta: float) -> void:
 	else:
 		_is_running = false
 		_stamina_component.recover(delta)
-		
+
 func _update_animation() -> void:
 	var movement_state: String = "idle"
 	if _input_direction != Vector2.ZERO:
 		movement_state = "run" if _is_running else "walk"
 	_animation_component.update(_input_direction, movement_state)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if _is_reading:
+		return
+	if event.is_action_pressed("interact"):
+		_interaction_component.try_interact()
+		get_viewport().set_input_as_handled()
+
+func _on_document_interacted(_document_text: String) -> void:
+	_is_reading = true
+
+func _on_reading_screen_closed() -> void:
+	_is_reading = false
 
 func _on_stamina_component_stamina_changed(current_stamina: float, max_stamina: float) -> void:
 	stamina_changed.emit(current_stamina, max_stamina)

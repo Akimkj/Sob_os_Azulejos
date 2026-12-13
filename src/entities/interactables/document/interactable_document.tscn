@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://2y6ph4uxlnyy"]
+
+[ext_resource type="Script" uid="uid://gusa7a0ql687" path="res://src/components/interactable_component.gd" id="1_3hokk"]
+[ext_resource type="Texture2D" uid="uid://cpr2av8mg0y3g" path="res://icon.svg" id="2_kb5bh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78l16"]
+size = Vector2(37.5, 18)
+
+[node name="InteractableDocument" type="Area2D" unique_id=35451708]
+position = Vector2(-1, 1)
+script = ExtResource("1_3hokk")
+document_text = "'Mais um morador desaparecido perto da Fonte do Ribeirão...'."
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=873131060]
+position = Vector2(1, -1)
+shape = SubResource("RectangleShape2D_78l16")
+debug_color = Color(0, 0.5326374, 0.9811639, 0.8745098)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1815295636]
+position = Vector2(1.0000001, -1.0000001)
+scale = Vector2(0.29492196, 0.14062501)
+texture = ExtResource("2_kb5bh")
