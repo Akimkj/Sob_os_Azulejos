@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://2y6ph4uxlnyy" path="res://src/entities/interactables/document/interactable_document.tscn" id="1_gp0ds"]
 [ext_resource type="PackedScene" uid="uid://uxthnwhxqf1e" path="res://src/entities/player/Player.tscn" id="2_xwpdt"]
+[ext_resource type="PackedScene" uid="uid://bia1tkmjwflv3" path="res://src/entities/interactables/hiding_spot/hiding_spot.tscn" id="3_xwpdt"]
 
 [node name="Teste" type="Node2D" unique_id=1029736661]
 
@@ -10,3 +11,9 @@ position = Vector2(426, 136)
 
 [node name="Player" parent="." unique_id=566876542 instance=ExtResource("2_xwpdt")]
 position = Vector2(28, 26)
+
+[node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("3_xwpdt")]
+position = Vector2(258, 257)
+
+[node name="HidingSpot2" parent="." unique_id=1087323652 instance=ExtResource("3_xwpdt")]
+position = Vector2(258, 257)

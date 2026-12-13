@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bia1tkmjwflv3"]
+
+[ext_resource type="Script" uid="uid://iktsd320p2q3" path="res://src/entities/interactables/hiding_spot/hiding_spot.gd" id="1_286m2"]
+[ext_resource type="Texture2D" uid="uid://b8le2l88dcq6g" path="res://src/assets/esconderijos/barril_esconderijo.png" id="2_6ynmx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78l16"]
+size = Vector2(52, 74)
+
+[node name="HidingSpot" type="Area2D" unique_id=1666431562]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1_286m2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=531964437]
+position = Vector2(7, 9)
+shape = SubResource("RectangleShape2D_78l16")
+debug_color = Color(0, 0.64705884, 0.21960784, 0.54901963)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1967715645]
+position = Vector2(7.062498, 7.7500033)
+scale = Vector2(0.04388428, 0.043212887)
+texture = ExtResource("2_6ynmx")
