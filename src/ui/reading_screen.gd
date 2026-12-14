@@ -1,7 +1,7 @@
 extends CanvasLayer
 
-@export var text_label: Label
 
+@export var image_rect: TextureRect
 func _ready() -> void:
 	hide()
 	EventBus.document_interacted.connect(_on_document_interacted)
@@ -11,8 +11,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		_close()
 		get_viewport().set_input_as_handled()
 
-func _on_document_interacted(document_text: String) -> void:
-	text_label.text = document_text
+func _on_document_interacted(document_image: Texture2D) -> void:
+	image_rect.texture = document_image
 	show()
 
 func _close() -> void:
