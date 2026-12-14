@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://dvhcs375of1ft"]
+
+[ext_resource type="Texture2D" uid="uid://klwf2ewk537s" path="res://src/assets/anaJansen/anaJansen.png" id="1_kad0h"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_smxqu"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_temyr"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4c1xt"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tispl"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bqwp7"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dyo2v"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6aguw"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0djh"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mg01k"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aobjs"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scole"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0dtba"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8n73"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_juts5"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_twjku"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwgj2"]
+atlas = ExtResource("1_kad0h")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_15v0t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_smxqu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_temyr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4c1xt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tispl")
+}],
+"loop": 1,
+"name": &"anaJansen_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bqwp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dyo2v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6aguw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g0djh")
+}],
+"loop": 1,
+"name": &"anaJansen_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mg01k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aobjs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scole")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0dtba")
+}],
+"loop": 1,
+"name": &"anaJansen_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x8n73")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_juts5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_twjku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwgj2")
+}],
+"loop": 1,
+"name": &"anaJansen_up",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kad0h"]
+size = Vector2(277.25, 81.875)
+
+[node name="anaJansen" type="CharacterBody2D" unique_id=1797294511]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=481551012]
+position = Vector2(22, 13)
+sprite_frames = SubResource("SpriteFrames_15v0t")
+animation = &"anaJansen_right"
+frame_progress = 0.9369548
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2058727588]
+position = Vector2(14, 41)
+shape = SubResource("RectangleShape2D_kad0h")
