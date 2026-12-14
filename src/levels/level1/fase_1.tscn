@@ -8,7 +8,10 @@
 [ext_resource type="Texture2D" uid="uid://deh1gyferkdva" path="res://src/assets/tilesets/fase_1/lampiao.png" id="6_t64nq"]
 [ext_resource type="Texture2D" uid="uid://2nh0mhf3n68h" path="res://src/assets/tilesets/fase_1/telhado.png" id="7_nicoi"]
 [ext_resource type="PackedScene" uid="uid://2y6ph4uxlnyy" path="res://src/entities/interactables/document/interactable_document.tscn" id="8_8hivq"]
+[ext_resource type="Texture2D" uid="uid://dkuodea03a05c" path="res://src/assets/cartazes/cartaz_patixa/Desparecida (4) (1).png" id="9_k6v4x"]
 [ext_resource type="PackedScene" uid="uid://bia1tkmjwflv3" path="res://src/entities/interactables/hiding_spot/hiding_spot.tscn" id="9_rwvum"]
+[ext_resource type="Texture2D" uid="uid://t0q7c1h3c26o" path="res://src/assets/cartazes/cartaz_kylie_Gui/Desparecida (2) (1).png" id="10_you8c"]
+[ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
 size = Vector2(257, 176)
@@ -22,7 +25,7 @@ a = Vector2(-36, -12)
 b = Vector2(45, 32)
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_r4yda"]
-a = Vector2(-5, -10)
+a = Vector2(-7, -12)
 b = Vector2(-5, 8)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_21wo2"]
@@ -42,7 +45,7 @@ fill_to = Vector2(0.5, 0)
 [node name="fase_1" type="Node2D" unique_id=451135186]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=728974252]
-position = Vector2(957, -641)
+position = Vector2(964, -640)
 texture = ExtResource("2_pgfg1")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=979688683]
@@ -189,7 +192,8 @@ texture = ExtResource("5_c04df")
 
 [node name="Lampiao" type="Sprite2D" parent="." unique_id=427549827]
 z_index = 2
-position = Vector2(-155, -424)
+position = Vector2(-147.5, -425)
+scale = Vector2(0.9470588, 0.9732619)
 texture = ExtResource("6_t64nq")
 
 [node name="Telhado" type="Sprite2D" parent="." unique_id=936664678]
@@ -199,6 +203,35 @@ texture = ExtResource("7_nicoi")
 
 [node name="InteractableDocument" parent="." unique_id=35451708 instance=ExtResource("8_8hivq")]
 position = Vector2(180, -52)
+document_image = ExtResource("9_k6v4x")
+
+[node name="Sprite2D" parent="InteractableDocument" index="1" unique_id=1815295636]
+position = Vector2(11.9389, -43.000004)
+scale = Vector2(0.025415711, 0.030004565)
+skew = -0.017453292
+texture = ExtResource("9_k6v4x")
+
+[node name="InteractableDocument2" parent="." unique_id=2069544852 instance=ExtResource("8_8hivq")]
+position = Vector2(-97, -767)
+document_image = ExtResource("10_you8c")
+
+[node name="Sprite2D" parent="InteractableDocument2" index="1" unique_id=1815295636]
+position = Vector2(6.630854, -52.50001)
+scale = Vector2(0.021230496, 0.023749994)
+texture = ExtResource("10_you8c")
+
+[node name="InteractableDocument3" parent="." unique_id=7802926 instance=ExtResource("8_8hivq")]
+position = Vector2(695, -404)
+document_image = ExtResource("11_t4lav")
+
+[node name="Sprite2D" parent="InteractableDocument3" index="1" unique_id=1815295636]
+position = Vector2(2.440431, -55.656254)
+scale = Vector2(0.021865156, 0.024140645)
+texture = ExtResource("11_t4lav")
 
 [node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("9_rwvum")]
 position = Vector2(196, 66)
+
+[editable path="InteractableDocument"]
+[editable path="InteractableDocument2"]
+[editable path="InteractableDocument3"]

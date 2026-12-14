@@ -64,7 +64,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("hide"):
 		_hide_component.try_toggle_hide()
 
-func _on_document_interacted(_document_text: String) -> void:
+func _on_document_interacted(_document_image: Texture2D = null) -> void:
 	_is_reading = true
 
 func _on_reading_screen_closed() -> void:
