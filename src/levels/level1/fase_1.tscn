@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bia1tkmjwflv3" path="res://src/entities/interactables/hiding_spot/hiding_spot.tscn" id="9_rwvum"]
 [ext_resource type="Texture2D" uid="uid://t0q7c1h3c26o" path="res://src/assets/cartazes/cartaz_kylie_Gui/Desparecida (2) (1).png" id="10_you8c"]
 [ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
-[ext_resource type="PackedScene" uid="uid://dvhcs375of1ft" path="res://ana_jansen.tscn" id="13_3j8bk"]
+[ext_resource type="PackedScene" uid="uid://bh2oydvek4sy4" path="res://src/entities/enemies/ana_jansen/ana_jansen.tscn" id="13_3j8bk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
 size = Vector2(257, 176)
@@ -233,9 +233,8 @@ texture = ExtResource("11_t4lav")
 [node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("9_rwvum")]
 position = Vector2(196, 66)
 
-[node name="anaJansen" parent="." unique_id=1797294511 instance=ExtResource("13_3j8bk")]
-position = Vector2(74, -7)
-scale = Vector2(0.4, 0.4)
+[node name="AnaJansen" parent="." unique_id=478667534 instance=ExtResource("13_3j8bk")]
+position = Vector2(-215, -467)
 
 [editable path="InteractableDocument"]
 [editable path="InteractableDocument2"]

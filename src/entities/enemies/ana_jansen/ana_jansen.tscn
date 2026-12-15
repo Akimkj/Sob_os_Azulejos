@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://bh2oydvek4sy4"]
 
+[ext_resource type="Script" uid="uid://ceavqljw3x66c" path="res://src/entities/enemies/ana_jansen/ana_jansen.gd" id="1_6vwqp"]
 [ext_resource type="Script" uid="uid://cn8t3d3t6qsv8" path="res://src/components/state_machine_component.gd" id="1_qppo3"]
 [ext_resource type="Script" uid="uid://djmeno40rbjuh" path="res://src/entities/enemies/ana_jansen/states/ana_patrol_state.gd" id="2_2c7we"]
+[ext_resource type="Resource" uid="uid://ddarr1fsquvre" path="res://src/core/data/ana_jansen_stats.tres" id="2_gg0m5"]
 [ext_resource type="Script" uid="uid://dry1nt0pw6qlu" path="res://src/entities/enemies/ana_jansen/states/ana_chase_state.gd" id="3_j3ccw"]
 [ext_resource type="Script" uid="uid://doh26kcksboip" path="res://src/entities/enemies/ana_jansen/states/ana_search_state.gd" id="4_7devg"]
 [ext_resource type="Script" uid="uid://bmjywq7virsw8" path="res://src/components/perception_component.gd" id="5_6vwqp"]
@@ -146,7 +148,12 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6vwqp"]
 size = Vector2(151, 142)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gg0m5"]
+size = Vector2(135, 129)
+
 [node name="AnaJansen" type="CharacterBody2D" unique_id=478667534]
+script = ExtResource("1_6vwqp")
+stats = ExtResource("2_gg0m5")
 
 [node name="StateMachineComponent" type="Node" parent="." unique_id=116885493 node_paths=PackedStringArray("actor", "initial_state")]
 unique_name_in_owner = true
@@ -198,3 +205,12 @@ animation = &"move_down"
 unique_name_in_owner = true
 position = Vector2(1.5, 4)
 shape = SubResource("RectangleShape2D_6vwqp")
+
+[node name="CatchComponent" type="Area2D" parent="." unique_id=28672115]
+unique_name_in_owner = true
+script = ExtResource("1_6vwqp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CatchComponent" unique_id=723842856]
+position = Vector2(2.5, 3.5)
+shape = SubResource("RectangleShape2D_gg0m5")
+debug_color = Color(0.8325039, 0.30546412, 0.6287659, 0.41960785)

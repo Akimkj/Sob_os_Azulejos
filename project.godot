@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 EventBus="*uid://b1krbuddlfb8r"
 ReadingScreen="*uid://ckyrynesp2ujy"
+GameManager="*uid://des0u47dte74k"
 
 [display]
 
