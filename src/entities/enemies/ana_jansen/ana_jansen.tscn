@@ -1,3 +1,56 @@
 [gd_scene format=3 uid="uid://bh2oydvek4sy4"]
 
+[ext_resource type="Script" uid="uid://cn8t3d3t6qsv8" path="res://src/components/state_machine_component.gd" id="1_qppo3"]
+[ext_resource type="Script" uid="uid://djmeno40rbjuh" path="res://src/entities/enemies/ana_jansen/states/ana_patrol_state.gd" id="2_2c7we"]
+[ext_resource type="Script" uid="uid://dry1nt0pw6qlu" path="res://src/entities/enemies/ana_jansen/states/ana_chase_state.gd" id="3_j3ccw"]
+[ext_resource type="Script" uid="uid://doh26kcksboip" path="res://src/entities/enemies/ana_jansen/states/ana_search_state.gd" id="4_7devg"]
+[ext_resource type="Script" uid="uid://bmjywq7virsw8" path="res://src/components/perception_component.gd" id="5_6vwqp"]
+[ext_resource type="Script" uid="uid://lj1a5qcejg7i" path="res://src/components/seek_movement_component.gd" id="6_gg0m5"]
+
 [node name="AnaJansen" type="CharacterBody2D" unique_id=478667534]
+
+[node name="StateMachineComponent" type="Node" parent="." unique_id=116885493 node_paths=PackedStringArray("actor", "initial_state")]
+unique_name_in_owner = true
+script = ExtResource("1_qppo3")
+actor = NodePath("..")
+initial_state = NodePath("AnaPatrolState")
+
+[node name="AnaPatrolState" type="Node" parent="StateMachineComponent" unique_id=1368315906]
+script = ExtResource("2_2c7we")
+
+[node name="AnaChaseState" type="Node" parent="StateMachineComponent" unique_id=472009184]
+script = ExtResource("3_j3ccw")
+
+[node name="AnaSearchState" type="Node" parent="StateMachineComponent" unique_id=17830196]
+script = ExtResource("4_7devg")
+
+[node name="GiveUpTimer" type="Timer" parent="StateMachineComponent/AnaSearchState" unique_id=941946945]
+
+[node name="PerceptionComponent" type="Area2D" parent="." unique_id=1991671614 node_paths=PackedStringArray("owner_body")]
+unique_name_in_owner = true
+script = ExtResource("5_6vwqp")
+owner_body = NodePath("..")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PerceptionComponent" unique_id=628620293]
+
+[node name="CheckTimer" type="Timer" parent="PerceptionComponent" unique_id=1508848575]
+
+[node name="SeekMovementComponent" type="Node" parent="." unique_id=1140136011 node_paths=PackedStringArray("body")]
+unique_name_in_owner = true
+script = ExtResource("6_gg0m5")
+body = NodePath("..")
+
+[node name="PatrolPoints" type="Node2D" parent="." unique_id=501277599]
+unique_name_in_owner = true
+
+[node name="Marker2D" type="Marker2D" parent="PatrolPoints" unique_id=1870751388]
+
+[node name="Marker2D2" type="Marker2D" parent="PatrolPoints" unique_id=198501615]
+
+[node name="DetectionSound" type="AudioStreamPlayer2D" parent="." unique_id=116923522]
+unique_name_in_owner = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2023147605]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128697424]
+unique_name_in_owner = true
