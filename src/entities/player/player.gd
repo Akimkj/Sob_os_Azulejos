@@ -1,3 +1,4 @@
+class_name Player
 extends CharacterBody2D
 
 signal stamina_changed(current_stamina: float, max_stamina: float)

@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://bh2oydvek4sy4"]
+
+[ext_resource type="Script" uid="uid://cn8t3d3t6qsv8" path="res://src/components/state_machine_component.gd" id="1_qppo3"]
+[ext_resource type="Script" uid="uid://djmeno40rbjuh" path="res://src/entities/enemies/ana_jansen/states/ana_patrol_state.gd" id="2_2c7we"]
+[ext_resource type="Script" uid="uid://dry1nt0pw6qlu" path="res://src/entities/enemies/ana_jansen/states/ana_chase_state.gd" id="3_j3ccw"]
+[ext_resource type="Script" uid="uid://doh26kcksboip" path="res://src/entities/enemies/ana_jansen/states/ana_search_state.gd" id="4_7devg"]
+[ext_resource type="Script" uid="uid://bmjywq7virsw8" path="res://src/components/perception_component.gd" id="5_6vwqp"]
+[ext_resource type="Script" uid="uid://lj1a5qcejg7i" path="res://src/components/seek_movement_component.gd" id="6_gg0m5"]
+[ext_resource type="Texture2D" uid="uid://klwf2ewk537s" path="res://src/assets/anaJansen/anaJansen.png" id="7_j3ccw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7devg"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6vwqp"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gg0m5"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgobv"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gm8u"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdhdi"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqsig"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67dbm"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0mird"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2va4b"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsrs6"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gowhh"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0freh"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogljv"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ef5px"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_koldh"]
+atlas = ExtResource("7_j3ccw")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7devg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7devg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6vwqp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gg0m5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgobv")
+}],
+"loop": 1,
+"name": &"move_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7gm8u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdhdi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qqsig")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_67dbm")
+}],
+"loop": 1,
+"name": &"move_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0mird")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2va4b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsrs6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gowhh")
+}],
+"loop": 1,
+"name": &"move_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0freh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogljv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ef5px")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_koldh")
+}],
+"loop": 1,
+"name": &"move_up",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6vwqp"]
+size = Vector2(151, 142)
+
+[node name="AnaJansen" type="CharacterBody2D" unique_id=478667534]
+
+[node name="StateMachineComponent" type="Node" parent="." unique_id=116885493 node_paths=PackedStringArray("actor", "initial_state")]
+unique_name_in_owner = true
+script = ExtResource("1_qppo3")
+actor = NodePath("..")
+initial_state = NodePath("AnaPatrolState")
+
+[node name="AnaPatrolState" type="Node" parent="StateMachineComponent" unique_id=1368315906]
+script = ExtResource("2_2c7we")
+
+[node name="AnaChaseState" type="Node" parent="StateMachineComponent" unique_id=472009184]
+script = ExtResource("3_j3ccw")
+
+[node name="AnaSearchState" type="Node" parent="StateMachineComponent" unique_id=17830196]
+script = ExtResource("4_7devg")
+
+[node name="GiveUpTimer" type="Timer" parent="StateMachineComponent/AnaSearchState" unique_id=941946945]
+
+[node name="PerceptionComponent" type="Area2D" parent="." unique_id=1991671614 node_paths=PackedStringArray("owner_body")]
+unique_name_in_owner = true
+script = ExtResource("5_6vwqp")
+owner_body = NodePath("..")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PerceptionComponent" unique_id=628620293]
+
+[node name="CheckTimer" type="Timer" parent="PerceptionComponent" unique_id=1508848575]
+
+[node name="SeekMovementComponent" type="Node" parent="." unique_id=1140136011 node_paths=PackedStringArray("body")]
+unique_name_in_owner = true
+script = ExtResource("6_gg0m5")
+body = NodePath("..")
+
+[node name="PatrolPoints" type="Node2D" parent="." unique_id=501277599]
+unique_name_in_owner = true
+
+[node name="Marker2D" type="Marker2D" parent="PatrolPoints" unique_id=1870751388]
+
+[node name="Marker2D2" type="Marker2D" parent="PatrolPoints" unique_id=198501615]
+
+[node name="DetectionSound" type="AudioStreamPlayer2D" parent="." unique_id=116923522]
+unique_name_in_owner = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2023147605]
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_7devg")
+animation = &"move_down"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128697424]
+unique_name_in_owner = true
+position = Vector2(1.5, 4)
+shape = SubResource("RectangleShape2D_6vwqp")
