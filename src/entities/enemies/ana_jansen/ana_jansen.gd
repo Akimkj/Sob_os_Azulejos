@@ -9,6 +9,8 @@ var _last_known_player_position: Vector2
 @onready var _perception: PerceptionComponent = %PerceptionComponent
 @onready var _catch: CatchComponent = %CatchComponent
 @onready var _seek: SeekMovementComponent = %SeekMovementComponent
+@onready var _animation_component: AnimationComponent = %AnimationComponent
+@onready var _directional_collision: DirectionalCollisionComponent = %DirectionalCollisionComponent
 @onready var _patrol_points_root: Node2D = %PatrolPoints
 @onready var _detection_sound: AudioStreamPlayer2D = %DetectionSound
 @onready var _collision_shape: CollisionShape2D = %CollisionShape2D
@@ -32,7 +34,10 @@ func get_patrol_points() -> Array[Vector2]:
 	return points
 
 func move_toward_point(target: Vector2, speed: float, delta: float) -> void:
-	_seek.move_towards(target, speed, delta)
+	var direction: Vector2 = _seek.move_towards(target, speed, delta)
+	if direction != Vector2.ZERO:
+		_animation_component.update(direction, "move")
+		_directional_collision.update(direction)
 
 func set_last_known_player_position(position: Vector2) -> void:
 	_last_known_player_position = position
