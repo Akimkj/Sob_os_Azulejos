@@ -13,6 +13,12 @@
 [ext_resource type="Texture2D" uid="uid://t0q7c1h3c26o" path="res://src/assets/cartazes/cartaz_kylie_Gui/Desparecida (2) (1).png" id="10_you8c"]
 [ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
 [ext_resource type="PackedScene" uid="uid://dvhcs375of1ft" path="res://ana_jansen.tscn" id="13_3j8bk"]
+[ext_resource type="PackedScene" uid="uid://cq66a6gujhfcm" path="res://src/entities/interactables/clue/clue_document.tscn" id="14_74nl7"]
+[ext_resource type="Texture2D" uid="uid://bt0ewfyabswx2" path="res://src/assets/clues/clue2.jpg" id="15_wvges"]
+[ext_resource type="Texture2D" uid="uid://bt1s7rj57qkm2" path="res://src/assets/clues/clue3.jpg" id="16_imhhc"]
+[ext_resource type="Texture2D" uid="uid://c1ki5hkuvtwg1" path="res://src/assets/clues/clue4.jpg" id="17_a45rw"]
+[ext_resource type="PackedScene" uid="uid://jx63ma5svvxx" path="res://src/entities/key/key_item.tscn" id="18_imhhc"]
+[ext_resource type="PackedScene" uid="uid://bmdh6dvt5re6c" path="res://src/entities/interactables/portao/portao.tscn" id="19_a45rw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
 size = Vector2(257, 176)
@@ -90,7 +96,7 @@ fill_to = Vector2(0.5, 0)
 [node name="fase_1" type="Node2D" unique_id=451135186]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=728974252]
-position = Vector2(964, -640)
+position = Vector2(970, -641)
 texture = ExtResource("2_pgfg1")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=979688683]
@@ -168,6 +174,22 @@ shape = SubResource("RectangleShape2D_20l4q")
 [node name="CollisionShape2D18" type="CollisionShape2D" parent="ColisaoCasarao1" unique_id=1122544908]
 position = Vector2(699, -1338)
 shape = SubResource("RectangleShape2D_8xctg")
+
+[node name="CollisionShape2D19" type="CollisionShape2D" parent="ColisaoCasarao1" unique_id=522731604]
+position = Vector2(791, -573)
+shape = SubResource("RectangleShape2D_e0qa4")
+
+[node name="CollisionShape2D20" type="CollisionShape2D" parent="ColisaoCasarao1" unique_id=1484302952]
+position = Vector2(1056, -569)
+shape = SubResource("RectangleShape2D_e0qa4")
+
+[node name="CollisionShape2D21" type="CollisionShape2D" parent="ColisaoCasarao1" unique_id=1227020397]
+position = Vector2(927, -883)
+shape = SubResource("RectangleShape2D_e0qa4")
+
+[node name="CollisionShape2D22" type="CollisionShape2D" parent="ColisaoCasarao1" unique_id=454723265]
+position = Vector2(1195, -857)
+shape = SubResource("RectangleShape2D_e0qa4")
 
 [node name="colisaoCadeiras" type="StaticBody2D" parent="." unique_id=452747679]
 
@@ -278,12 +300,6 @@ texture = SubResource("GradientTexture2D_e0qa4")
 position = Vector2(-65.99999, -730.00006)
 scale = Vector2(1.2999998, 1.3)
 
-[node name="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="0" unique_id=1870751388]
-gizmo_extents = 452.4
-
-[node name="Marker2D2" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="1" unique_id=198501615]
-gizmo_extents = 117.1
-
 [node name="ArvoreFrente" type="Sprite2D" parent="." unique_id=15636891]
 z_index = 2
 position = Vector2(-45, -352)
@@ -344,6 +360,41 @@ texture = ExtResource("11_t4lav")
 
 [node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("9_rwvum")]
 position = Vector2(196, 66)
+
+[node name="ClueDocument" parent="." unique_id=9341352 instance=ExtResource("14_74nl7")]
+position = Vector2(-174.99997, -405)
+scale = Vector2(0.1, 0.1)
+skew = 0.53232545
+
+[node name="ClueDocument2" parent="." unique_id=716787153 instance=ExtResource("14_74nl7")]
+position = Vector2(395.00006, -1184)
+scale = Vector2(0.1, 0.1)
+skew = 0.53232545
+document_image = ExtResource("15_wvges")
+clue_id = "bilhete_2"
+
+[node name="ClueDocument3" parent="." unique_id=1986391358 instance=ExtResource("14_74nl7")]
+position = Vector2(1419.0001, -464)
+scale = Vector2(0.1, 0.1)
+skew = 0.53232545
+document_image = ExtResource("16_imhhc")
+clue_id = "bilhete_3"
+
+[node name="ClueDocument4" parent="." unique_id=1917479980 instance=ExtResource("14_74nl7")]
+position = Vector2(1332.9999, -811.99994)
+scale = Vector2(0.1, 0.1)
+skew = 0.35604715
+document_image = ExtResource("17_a45rw")
+clue_id = "bilhete_4"
+
+[node name="KeyItem" parent="." unique_id=1572757645 instance=ExtResource("18_imhhc")]
+visible = false
+position = Vector2(1548, -696)
+scale = Vector2(0.1, 0.1)
+
+[node name="portao" parent="." unique_id=291498390 instance=ExtResource("19_a45rw")]
+position = Vector2(1667, -1057)
+scale = Vector2(0.1, 0.1)
 
 [editable path="ElementosYSort/AnaJansen"]
 [editable path="InteractableDocument"]
