@@ -149,6 +149,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6vwqp"]
 size = Vector2(152.45454, 124)
 
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg0m5"]
 size = Vector2(145.45454, 116.31818)
 
@@ -202,6 +203,7 @@ animation = &"move_right"
 unique_name_in_owner = true
 position = Vector2(0.7727279, -5)
 shape = SubResource("RectangleShape2D_6vwqp")
+
 
 [node name="CatchComponent" type="Area2D" parent="." unique_id=28672115]
 unique_name_in_owner = true

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bmdh6dvt5re6c"]
+
+[ext_resource type="Script" uid="uid://dpmayt3260ucw" path="res://src/entities/interactables/portao/portao.gd" id="1_arvn4"]
+[ext_resource type="Texture2D" uid="uid://cjie4chlkdi0" path="res://src/assets/portao/portao.png" id="2_5lxhr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
+size = Vector2(145.00002, 579.9999)
+
+[node name="portao" type="Area2D" unique_id=291498390]
+position = Vector2(1.9999999, -1.0000001)
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_arvn4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=628756649]
+texture = ExtResource("2_5lxhr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=52828874]
+position = Vector2(-5, 245)
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_e0qa4")
