@@ -26,3 +26,8 @@ func interact() -> void:
 		sprite.visible = true
 
 	print("Portão aberto! Fase 1 concluída!")
+
+	MissionManager.hide_mission_panel()
+
+	await get_tree().create_timer(1.0).timeout
+	get_tree().change_scene_to_file("res://src/levels/level1/transicao_fase_2.tscn")

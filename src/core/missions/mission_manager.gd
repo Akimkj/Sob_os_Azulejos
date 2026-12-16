@@ -1,4 +1,3 @@
-
 extends Node
 
 signal clues_progress_updated(found: int, total: int)
@@ -15,6 +14,7 @@ var objective_label: Label
 var progress_label: Label
 var progress_bar: ProgressBar
 var key_item: Node2D
+var mission_canvas: CanvasLayer
 
 
 func _ready() -> void:
@@ -25,14 +25,14 @@ func _ready() -> void:
 
 
 func _create_mission_panel() -> void:
-	var canvas := CanvasLayer.new()
-	canvas.layer = 10
-	add_child(canvas)
+	mission_canvas = CanvasLayer.new()
+	mission_canvas.layer = 10
+	add_child(mission_canvas)
 
 	var panel := PanelContainer.new()
 	panel.position = Vector2(20, 20)
 	panel.custom_minimum_size = Vector2(270, 100)
-	canvas.add_child(panel)
+	mission_canvas.add_child(panel)
 
 	var margin := MarginContainer.new()
 	margin.add_theme_constant_override("margin_left", 12)
@@ -115,3 +115,8 @@ func _update_panel() -> void:
 		objective_label.text = "Vá até a Fonte do Ribeirão."
 		progress_label.text = "Chave encontrada."
 		progress_bar.value = TOTAL_CLUES
+
+
+func hide_mission_panel() -> void:
+	if mission_canvas != null:
+		mission_canvas.hide()

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d3lamapjvhgi7"]
+
+[ext_resource type="Script" uid="uid://w1htno7klnef" path="res://src/levels/level1/transicao_fase_2.gd" id="1_dtclc"]
+[ext_resource type="Texture2D" uid="uid://btpwd7nwnw7ru" path="res://src/assets/transiçao/transicao_fase_2.png" id="1_f5fbf"]
+
+[node name="TransicaoFase2" type="Control" unique_id=1803837917]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_dtclc")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=170680436]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 1115.0
+offset_bottom = 609.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_f5fbf")
+expand_mode = 1
