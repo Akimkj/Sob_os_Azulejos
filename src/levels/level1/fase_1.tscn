@@ -11,13 +11,15 @@
 [ext_resource type="Texture2D" uid="uid://dkuodea03a05c" path="res://src/assets/cartazes/cartaz_patixa/Desparecida (4) (1).png" id="9_k6v4x"]
 [ext_resource type="PackedScene" uid="uid://bia1tkmjwflv3" path="res://src/entities/interactables/hiding_spot/hiding_spot.tscn" id="9_rwvum"]
 [ext_resource type="Texture2D" uid="uid://t0q7c1h3c26o" path="res://src/assets/cartazes/cartaz_kylie_Gui/Desparecida (2) (1).png" id="10_you8c"]
+[ext_resource type="Texture2D" uid="uid://d1v7d3f3ne8as" path="res://src/assets/cartazes/cartaz_Ola_gostaria/Desparecida (5) (1).png" id="11_7xbxd"]
 [ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
+[ext_resource type="Texture2D" uid="uid://cqtr3gpvctq8s" path="res://src/assets/cartazes/cartaz_Maria Joao/Desparecida (6) (1).png" id="12_72ce5"]
 [ext_resource type="PackedScene" uid="uid://dvhcs375of1ft" path="res://ana_jansen.tscn" id="13_3j8bk"]
 [ext_resource type="PackedScene" uid="uid://cq66a6gujhfcm" path="res://src/entities/interactables/clue/clue_document.tscn" id="14_74nl7"]
-[ext_resource type="Texture2D" uid="uid://bt0ewfyabswx2" path="res://src/assets/clues/clue2.jpg" id="15_wvges"]
-[ext_resource type="Texture2D" uid="uid://bt1s7rj57qkm2" path="res://src/assets/clues/clue3.jpg" id="16_imhhc"]
-[ext_resource type="Texture2D" uid="uid://c1ki5hkuvtwg1" path="res://src/assets/clues/clue4.jpg" id="17_a45rw"]
+[ext_resource type="Texture2D" uid="uid://bku835ewaimmi" path="res://src/assets/clues/Carta_2 (1).png" id="16_72ce5"]
+[ext_resource type="Texture2D" uid="uid://cjecslu452yvd" path="res://src/assets/clues/CARTA_3 (1) (1).png" id="17_lkr0w"]
 [ext_resource type="PackedScene" uid="uid://jx63ma5svvxx" path="res://src/entities/key/key_item.tscn" id="18_imhhc"]
+[ext_resource type="Texture2D" uid="uid://blns7jko38nnn" path="res://src/assets/clues/CARTA_4 (1).png" id="18_ld62o"]
 [ext_resource type="PackedScene" uid="uid://bmdh6dvt5re6c" path="res://src/entities/interactables/portao/portao.tscn" id="19_a45rw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
@@ -77,7 +79,7 @@ size = Vector2(89, 968)
 size = Vector2(1664, 120)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_21wo2"]
-size = Vector2(23.6875, 33)
+size = Vector2(18.84375, 25.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_45epj"]
 size = Vector2(60, 25)
@@ -93,10 +95,22 @@ fill = 1
 fill_from = Vector2(0.5235294, 0.5352941)
 fill_to = Vector2(0.5, 0)
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_fdm2o"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_3c2fn"]
+light_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_osicj"]
+light_mode = 1
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a45rw"]
+load_path = "res://.godot/imported/CARTA_1 (1) (1).png-71c1c7d33964a0f80bdf386070a5706b.ctex"
+
 [node name="fase_1" type="Node2D" unique_id=451135186]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=728974252]
-position = Vector2(970, -641)
+position = Vector2(972, -647)
 texture = ExtResource("2_pgfg1")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=979688683]
@@ -222,7 +236,7 @@ position = Vector2(-35, 55)
 shape = SubResource("RectangleShape2D_21wo2")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=1908279605]
-position = Vector2(-43, -127)
+position = Vector2(-40.578125, -123.25)
 shape = SubResource("RectangleShape2D_21wo2")
 
 [node name="CollisionShape2D13" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=4467740]
@@ -307,7 +321,7 @@ texture = ExtResource("3_jwx34")
 
 [node name="ArvoreFrente2" type="Sprite2D" parent="." unique_id=528747594]
 z_index = 2
-position = Vector2(-213, -78)
+position = Vector2(-199, -70)
 scale = Vector2(1.1, 1.0236843)
 texture = ExtResource("4_sxdd7")
 
@@ -318,7 +332,7 @@ texture = ExtResource("5_c04df")
 
 [node name="Lampiao" type="Sprite2D" parent="." unique_id=427549827]
 z_index = 2
-position = Vector2(-147.5, -425)
+position = Vector2(-142, -425.00003)
 scale = Vector2(0.9470588, 0.9732619)
 texture = ExtResource("6_t64nq")
 
@@ -331,11 +345,70 @@ texture = ExtResource("7_nicoi")
 position = Vector2(180, -52)
 document_image = ExtResource("9_k6v4x")
 
+[node name="CollisionShape2D" parent="InteractableDocument" index="0" unique_id=873131060]
+position = Vector2(8, -3)
+
 [node name="Sprite2D" parent="InteractableDocument" index="1" unique_id=1815295636]
 position = Vector2(11.9389, -43.000004)
 scale = Vector2(0.025415711, 0.030004565)
 skew = -0.017453292
 texture = ExtResource("9_k6v4x")
+
+[node name="Label" type="Label" parent="InteractableDocument" unique_id=643551083]
+material = SubResource("CanvasItemMaterial_fdm2o")
+offset_left = -20.999998
+offset_top = -32.999996
+offset_right = 135.0
+offset_bottom = -9.999996
+scale = Vector2(0.4, 0.4)
+text = "[F] PARA  INTERAGIR"
+horizontal_alignment = 1
+
+[node name="InteractableDocument4" parent="." unique_id=1145644774 instance=ExtResource("8_8hivq")]
+position = Vector2(1703, -20)
+document_image = ExtResource("11_7xbxd")
+
+[node name="CollisionShape2D" parent="InteractableDocument4" index="0" unique_id=873131060]
+position = Vector2(-1, -2)
+
+[node name="Sprite2D" parent="InteractableDocument4" index="1" unique_id=1815295636]
+position = Vector2(0, -43)
+scale = Vector2(0.025415711, 0.030004565)
+skew = -0.017453292
+texture = ExtResource("11_7xbxd")
+
+[node name="Label" type="Label" parent="InteractableDocument4" unique_id=800129045]
+material = SubResource("CanvasItemMaterial_fdm2o")
+offset_left = -20.999998
+offset_top = -32.999996
+offset_right = 135.0
+offset_bottom = -9.999996
+scale = Vector2(0.4, 0.4)
+text = "[F] PARA  INTERAGIR"
+horizontal_alignment = 1
+
+[node name="InteractableDocument5" parent="." unique_id=1580777289 instance=ExtResource("8_8hivq")]
+position = Vector2(1153, -1062)
+document_image = ExtResource("12_72ce5")
+
+[node name="CollisionShape2D" parent="InteractableDocument5" index="0" unique_id=873131060]
+position = Vector2(-9, -10)
+
+[node name="Sprite2D" parent="InteractableDocument5" index="1" unique_id=1815295636]
+position = Vector2(-8.000004, -47.000004)
+scale = Vector2(0.025415711, 0.030004565)
+skew = -0.017453292
+texture = ExtResource("12_72ce5")
+
+[node name="Label" type="Label" parent="InteractableDocument5" unique_id=1766353167]
+material = SubResource("CanvasItemMaterial_fdm2o")
+offset_left = -34.999996
+offset_top = -27.999996
+offset_right = 121.0
+offset_bottom = -4.999996
+scale = Vector2(0.4, 0.4)
+text = "[F] PARA  INTERAGIR"
+horizontal_alignment = 1
 
 [node name="InteractableDocument2" parent="." unique_id=2069544852 instance=ExtResource("8_8hivq")]
 position = Vector2(-97, -767)
@@ -346,17 +419,37 @@ position = Vector2(6.630854, -52.50001)
 scale = Vector2(0.021230496, 0.023749994)
 texture = ExtResource("10_you8c")
 
+[node name="Label" type="Label" parent="InteractableDocument2" unique_id=610102469]
+material = SubResource("CanvasItemMaterial_3c2fn")
+offset_left = -22.0
+offset_top = -33.999996
+offset_right = 134.0
+offset_bottom = -10.999996
+scale = Vector2(0.4, 0.4)
+text = "[F] PARA  INTERAGIR"
+horizontal_alignment = 1
+
 [node name="InteractableDocument3" parent="." unique_id=7802926 instance=ExtResource("8_8hivq")]
 position = Vector2(1751, -361)
 document_image = ExtResource("11_t4lav")
 
 [node name="CollisionShape2D" parent="InteractableDocument3" index="0" unique_id=873131060]
-position = Vector2(43, -20)
+position = Vector2(43, -28)
 
 [node name="Sprite2D" parent="InteractableDocument3" index="1" unique_id=1815295636]
-position = Vector2(59.00003, -71)
+position = Vector2(42.00003, -65)
 scale = Vector2(0.021865156, 0.024140645)
 texture = ExtResource("11_t4lav")
+
+[node name="Label" type="Label" parent="InteractableDocument3" unique_id=614497329]
+material = SubResource("CanvasItemMaterial_osicj")
+offset_left = 10.999999
+offset_top = -56.999992
+offset_right = 167.0
+offset_bottom = -33.999992
+scale = Vector2(0.4, 0.4)
+text = "[F] PARA  INTERAGIR"
+horizontal_alignment = 1
 
 [node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("9_rwvum")]
 position = Vector2(196, 66)
@@ -365,31 +458,42 @@ position = Vector2(196, 66)
 position = Vector2(-174.99997, -405)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
+document_image = SubResource("CompressedTexture2D_a45rw")
+
+[node name="Label" type="Label" parent="ClueDocument" unique_id=727939432]
+material = SubResource("CanvasItemMaterial_fdm2o")
+offset_left = -142.73901
+offset_top = 290.1482
+offset_right = 13.260986
+offset_bottom = 371.3894
+scale = Vector2(3, 3)
+text = "[F] PARA  INTERAGIR"
+horizontal_alignment = 1
 
 [node name="ClueDocument2" parent="." unique_id=716787153 instance=ExtResource("14_74nl7")]
 position = Vector2(395.00006, -1184)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
-document_image = ExtResource("15_wvges")
+document_image = ExtResource("16_72ce5")
 clue_id = "bilhete_2"
 
 [node name="ClueDocument3" parent="." unique_id=1986391358 instance=ExtResource("14_74nl7")]
 position = Vector2(1419.0001, -464)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
-document_image = ExtResource("16_imhhc")
+document_image = ExtResource("17_lkr0w")
 clue_id = "bilhete_3"
 
 [node name="ClueDocument4" parent="." unique_id=1917479980 instance=ExtResource("14_74nl7")]
 position = Vector2(1332.9999, -811.99994)
 scale = Vector2(0.1, 0.1)
 skew = 0.35604715
-document_image = ExtResource("17_a45rw")
+document_image = ExtResource("18_ld62o")
 clue_id = "bilhete_4"
 
 [node name="KeyItem" parent="." unique_id=1572757645 instance=ExtResource("18_imhhc")]
 visible = false
-position = Vector2(1548, -696)
+position = Vector2(-226.99998, 55.999992)
 scale = Vector2(0.1, 0.1)
 
 [node name="portao" parent="." unique_id=291498390 instance=ExtResource("19_a45rw")]
@@ -398,5 +502,7 @@ scale = Vector2(0.1, 0.1)
 
 [editable path="ElementosYSort/AnaJansen"]
 [editable path="InteractableDocument"]
+[editable path="InteractableDocument4"]
+[editable path="InteractableDocument5"]
 [editable path="InteractableDocument2"]
 [editable path="InteractableDocument3"]

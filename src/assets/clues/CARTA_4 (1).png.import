@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4pdyrj2cc11k"
-path="res://.godot/imported/clue1.jpg-92ea23ce8c8cc94d1aa957332f34e974.ctex"
+uid="uid://blns7jko38nnn"
+path="res://.godot/imported/CARTA_4 (1).png-21cf4ab37ab46cdd608891e03cbb0917.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/clues/clue1.jpg"
-dest_files=["res://.godot/imported/clue1.jpg-92ea23ce8c8cc94d1aa957332f34e974.ctex"]
+source_file="res://src/assets/clues/CARTA_4 (1).png"
+dest_files=["res://.godot/imported/CARTA_4 (1).png-21cf4ab37ab46cdd608891e03cbb0917.ctex"]
 
 [params]
 
