@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://vx3ssy4r2o4e"]
+
+[ext_resource type="Texture2D" uid="uid://chabtbrcmhay" path="res://src/assets/tilesets/fase_2/cobra/corpo_cobra.png" id="1_yq4c2"]
+
+[node name="TrechoCobraVertical" type="Node2D" unique_id=1911834248]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1117823977]
+texture = ExtResource("1_yq4c2")
+region_enabled = true
+region_rect = Rect2(1180, 390, 140, 390)

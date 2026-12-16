@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://csbfepu08nd5"]
+
+[ext_resource type="Texture2D" uid="uid://m2jx41gvgl1l" path="res://src/assets/tilesets/fase_2/cenario/mapa_fase2.jpeg" id="1_a52lr"]
+[ext_resource type="PackedScene" uid="uid://uxthnwhxqf1e" path="res://src/entities/player/Player.tscn" id="2_8gtgc"]
+[ext_resource type="PackedScene" uid="uid://xef0vrk5tl6j" path="res://src/entities/enemies/cobra/trecho_cobra.tscn" id="3_b0jfh"]
+[ext_resource type="PackedScene" uid="uid://vx3ssy4r2o4e" path="res://src/entities/enemies/cobra/trecho_cobra_vertical.tscn" id="4_6x4ov"]
+[ext_resource type="PackedScene" uid="uid://kbqdlepeeat7" path="res://src/entities/enemies/cobra/trecho_cobra_curva.tscn" id="5_ijmop"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_21wo2"]
+radius = 73.68175
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21wo2"]
+size = Vector2(306, 273)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r4yda"]
+size = Vector2(700, 118)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rorn7"]
+size = Vector2(407.5, 296)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gohfy"]
+size = Vector2(139.92752, 260.41803)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_24ym7"]
+size = Vector2(538, 652)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b3lak"]
+size = Vector2(154, 349.5)
+
+[node name="fase2" type="Node2D" unique_id=1040690907]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=712281930]
+position = Vector2(119, 174)
+scale = Vector2(2, 1.978)
+texture = ExtResource("1_a52lr")
+
+[node name="Player" parent="." unique_id=566876542 instance=ExtResource("2_8gtgc")]
+position = Vector2(-2441, -918)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1420330077]
+position = Vector2(449, 15)
+
+[node name="ColisoesCenario" type="StaticBody2D" parent="." unique_id=966497147]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ColisoesCenario" unique_id=503417098]
+visible = false
+position = Vector2(-1555, 163)
+shape = SubResource("CircleShape2D_21wo2")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="ColisoesCenario" unique_id=2097685417]
+position = Vector2(-2442, -631)
+shape = SubResource("RectangleShape2D_21wo2")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="ColisoesCenario" unique_id=568326901]
+position = Vector2(-2439, -1197)
+shape = SubResource("RectangleShape2D_21wo2")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="ColisoesCenario" unique_id=800942100]
+position = Vector2(-1749, -963)
+shape = SubResource("RectangleShape2D_r4yda")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="ColisoesCenario" unique_id=2108843399]
+position = Vector2(-1907.75, -509)
+shape = SubResource("RectangleShape2D_rorn7")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="ColisoesCenario" unique_id=901258284]
+position = Vector2(-2146, -1030)
+skew = -1.2810718
+shape = SubResource("RectangleShape2D_gohfy")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="ColisoesCenario" unique_id=24636303]
+position = Vector2(-2222, -642)
+scale = Vector2(1, 1.3300916)
+skew = -1.0210178
+shape = SubResource("RectangleShape2D_gohfy")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="ColisoesCenario" unique_id=1635908752]
+position = Vector2(-1135, -686)
+shape = SubResource("RectangleShape2D_24ym7")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="ColisoesCenario" unique_id=142289627]
+position = Vector2(-718, -323)
+shape = SubResource("RectangleShape2D_24ym7")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="ColisoesCenario" unique_id=1832229475]
+position = Vector2(-1053, -466.75)
+shape = SubResource("RectangleShape2D_b3lak")
+
+[node name="TrechoCobra" parent="." unique_id=1336771620 instance=ExtResource("3_b0jfh")]
+position = Vector2(-1540, 754.00006)
+scale = Vector2(0.6, 0.6)
+skew = 0.35430184
+
+[node name="TrechoCobraVertical" parent="." unique_id=1911834248 instance=ExtResource("4_6x4ov")]
+position = Vector2(-1814, 2)
+scale = Vector2(0.53, 0.53)
+
+[node name="TrechoCobraVertical2" parent="." unique_id=1197918412 instance=ExtResource("4_6x4ov")]
+position = Vector2(-1857.0001, 373)
+scale = Vector2(0.6, 0.6)
+
+[node name="TrechoCobraCurva" parent="." unique_id=548411500 instance=ExtResource("5_ijmop")]
+position = Vector2(-1735, -304)
+scale = Vector2(0.5, 0.5)
