@@ -9,7 +9,11 @@
 [ext_resource type="Script" uid="uid://bmjywq7virsw8" path="res://src/components/perception_component.gd" id="5_6vwqp"]
 [ext_resource type="Script" uid="uid://lj1a5qcejg7i" path="res://src/components/seek_movement_component.gd" id="6_gg0m5"]
 [ext_resource type="Texture2D" uid="uid://klwf2ewk537s" path="res://src/assets/anaJansen/anaJansen.png" id="7_j3ccw"]
+[ext_resource type="Script" uid="uid://d2h1v4164538t" path="res://src/components/catch_component.gd" id="9_lgobv"]
 [ext_resource type="Script" uid="uid://cuhkmaxcvx1x4" path="res://src/components/animation_component.gd" id="10_gg0m5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gg0m5"]
+radius = 510.00146
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7devg"]
 atlas = ExtResource("7_j3ccw")
@@ -149,12 +153,11 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6vwqp"]
 size = Vector2(152.45454, 124)
 
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg0m5"]
 size = Vector2(145.45454, 116.31818)
 
 [node name="AnaJansen" type="CharacterBody2D" unique_id=478667534]
-scale = Vector2(1.3, 1.3)
+collision_layer = 8
 script = ExtResource("1_6vwqp")
 stats = ExtResource("2_gg0m5")
 
@@ -177,10 +180,14 @@ script = ExtResource("4_7devg")
 
 [node name="PerceptionComponent" type="Area2D" parent="." unique_id=1991671614 node_paths=PackedStringArray("owner_body")]
 unique_name_in_owner = true
+collision_mask = 2
 script = ExtResource("5_6vwqp")
 owner_body = NodePath("..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PerceptionComponent" unique_id=628620293]
+scale = Vector2(0.8, 0.8)
+shape = SubResource("CircleShape2D_gg0m5")
+debug_color = Color(0.66067845, 0.5133743, 0.09425021, 0.41960785)
 
 [node name="CheckTimer" type="Timer" parent="PerceptionComponent" unique_id=1508848575]
 
@@ -191,23 +198,26 @@ unique_name_in_owner = true
 
 [node name="Marker2D2" type="Marker2D" parent="PatrolPoints" unique_id=198501615]
 
+[node name="Marker2D3" type="Marker2D" parent="PatrolPoints" unique_id=1904622100]
+
+[node name="Marker2D4" type="Marker2D" parent="PatrolPoints" unique_id=18320293]
+
 [node name="DetectionSound" type="AudioStreamPlayer2D" parent="." unique_id=116923522]
 unique_name_in_owner = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2023147605]
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_7devg")
-animation = &"move_right"
+animation = &"move_up"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128697424]
 unique_name_in_owner = true
 position = Vector2(0.7727279, -5)
 shape = SubResource("RectangleShape2D_6vwqp")
 
-
 [node name="CatchComponent" type="Area2D" parent="." unique_id=28672115]
 unique_name_in_owner = true
-script = ExtResource("1_6vwqp")
+script = ExtResource("9_lgobv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CatchComponent" unique_id=723842856]
 position = Vector2(0.9090947, -4.5454545)
