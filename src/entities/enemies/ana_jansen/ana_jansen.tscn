@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://bh2oydvek4sy4"]
 
+[ext_resource type="Script" uid="uid://ceavqljw3x66c" path="res://src/entities/enemies/ana_jansen/ana_jansen.gd" id="1_6vwqp"]
 [ext_resource type="Script" uid="uid://cn8t3d3t6qsv8" path="res://src/components/state_machine_component.gd" id="1_qppo3"]
 [ext_resource type="Script" uid="uid://djmeno40rbjuh" path="res://src/entities/enemies/ana_jansen/states/ana_patrol_state.gd" id="2_2c7we"]
+[ext_resource type="Resource" uid="uid://ddarr1fsquvre" path="res://src/core/data/ana_jansen_stats.tres" id="2_gg0m5"]
 [ext_resource type="Script" uid="uid://dry1nt0pw6qlu" path="res://src/entities/enemies/ana_jansen/states/ana_chase_state.gd" id="3_j3ccw"]
 [ext_resource type="Script" uid="uid://doh26kcksboip" path="res://src/entities/enemies/ana_jansen/states/ana_search_state.gd" id="4_7devg"]
 [ext_resource type="Script" uid="uid://bmjywq7virsw8" path="res://src/components/perception_component.gd" id="5_6vwqp"]

@@ -7,6 +7,7 @@ var _last_known_player_position: Vector2
 
 @onready var _state_machine: StateMachineComponent = %StateMachineComponent
 @onready var _perception: PerceptionComponent = %PerceptionComponent
+@onready var _catch: CatchComponent = %CatchComponent
 @onready var _seek: SeekMovementComponent = %SeekMovementComponent
 @onready var _animation_component: AnimationComponent = %AnimationComponent
 @onready var _directional_collision: DirectionalCollisionComponent = %DirectionalCollisionComponent
@@ -19,8 +20,10 @@ func _ready() -> void:
 	_collision_shape.disabled = true
 	_state_machine.set_physics_process(false)
 	_perception.monitoring = false
+	_catch.monitoring = false
 	_perception.player_spotted.connect(_on_player_spotted)
 	_perception.player_lost.connect(_on_player_lost)
+	_catch.player_caught.connect(_on_player_caught)
 	EventBus.ana_jansen_first_sighting_triggered.connect(_on_first_sighting_triggered)
 
 func get_patrol_points() -> Array[Vector2]:
@@ -51,6 +54,7 @@ func activate_at(spawn_position: Vector2, target_player: Player) -> void:
 	_collision_shape.disabled = false
 	_state_machine.set_physics_process(true)
 	_perception.monitoring = true
+	_catch.monitoring = true
 	set_last_known_player_position(target_player.global_position)
 	_state_machine.force_state(_state_machine.get_node(^"AnaChaseState"))
 
@@ -59,6 +63,9 @@ func _on_player_spotted(player: Player) -> void:
 
 func _on_player_lost() -> void:
 	_state_machine.dispatch_event(&"player_lost", null)
+
+func _on_player_caught(_player: Player) -> void:
+	EventBus.game_over_triggered.emit()
 
 func _on_first_sighting_triggered(spawn_position: Vector2, target_player: Player) -> void:
 	activate_at(spawn_position, target_player)
