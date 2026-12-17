@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vexs4s7u3a3"
-path="res://.godot/imported/telhado_adicional_05.png-715128b66cadb2ab1e496f50a5987604.ctex"
+uid="uid://c1gkrr0b3u1tq"
+path="res://.godot/imported/fonte_ribeirao.png-4d2b2183c54f183a455b43c927d5c63e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/tilesets/fase_1/telhados/telhado_adicional_05.png"
-dest_files=["res://.godot/imported/telhado_adicional_05.png-715128b66cadb2ab1e496f50a5987604.ctex"]
+source_file="res://src/assets/tilesets/fase_1/fonte_ribeirao.png"
+dest_files=["res://.godot/imported/fonte_ribeirao.png-4d2b2183c54f183a455b43c927d5c63e.ctex"]
 
 [params]
 

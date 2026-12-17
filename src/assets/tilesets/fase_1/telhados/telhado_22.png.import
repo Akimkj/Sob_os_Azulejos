@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drm18p5b1buey"
-path="res://.godot/imported/telhado_adicional_06.png-eb951b278f674efa270b15986305eb2d.ctex"
+uid="uid://bad6yyeh2uj7e"
+path="res://.godot/imported/telhado_22.png-2dc788b5153693fa35b278826d5b6cb9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/tilesets/fase_1/telhados/telhado_adicional_06.png"
-dest_files=["res://.godot/imported/telhado_adicional_06.png-eb951b278f674efa270b15986305eb2d.ctex"]
+source_file="res://src/assets/tilesets/fase_1/telhados/telhado_22.png"
+dest_files=["res://.godot/imported/telhado_22.png-2dc788b5153693fa35b278826d5b6cb9.ctex"]
 
 [params]
 
