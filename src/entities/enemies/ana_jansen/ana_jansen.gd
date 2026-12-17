@@ -78,3 +78,6 @@ func _on_player_caught(_player: Player) -> void:
 
 func _on_first_sighting_triggered(spawn_position: Vector2, target_player: Player) -> void:
 	activate_at(spawn_position, target_player)
+	
+func has_arrived_at_target() -> bool:
+	return _seek.has_arrived()

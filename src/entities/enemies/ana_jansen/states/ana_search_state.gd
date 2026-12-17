@@ -1,8 +1,6 @@
 class_name AnaSearchState
 extends State
 
-const ARRIVAL_THRESHOLD: float = 6.0
-
 var _ana: AnaJansen
 
 @onready var _give_up_timer: Timer = $GiveUpTimer
@@ -25,8 +23,7 @@ func exit() -> void:
 
 func physics_update(delta: float) -> void:
 	var target: Vector2 = _ana.get_last_known_player_position()
-	if _ana.global_position.distance_to(target) > ARRIVAL_THRESHOLD:
-		_ana.move_toward_point(target, _ana.stats.patrol_speed, delta)
+	_ana.move_toward_point(target, _ana.stats.patrol_speed, delta)
 
 
 func handle_event(event_name: StringName, payload: Variant) -> void:

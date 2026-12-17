@@ -424,6 +424,7 @@ size = Vector2(55, 65)
 [node name="Player" type="CharacterBody2D" unique_id=566876542]
 collision_layer = 2
 script = ExtResource("1_vna0p")
+hidden_sprite_alpha = null
 
 [node name="MovementComponent" type="Node" parent="." unique_id=1845176347 node_paths=PackedStringArray("body")]
 script = ExtResource("1_awdo7")

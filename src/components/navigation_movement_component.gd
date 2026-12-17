@@ -15,3 +15,6 @@ func move_towards(target_position: Vector2, speed: float, _delta: float) -> Vect
 	body.velocity = direction * speed
 	body.move_and_slide()
 	return direction
+	
+func has_arrived() -> bool:
+	return agent.is_navigation_finished()

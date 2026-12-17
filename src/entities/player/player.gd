@@ -59,6 +59,14 @@ func is_currently_hidden() -> bool:
 	return _hide_component.is_hidden
 
 
+func get_current_stamina() -> float:
+	return _stamina_component.current_stamina
+
+
+func get_max_stamina() -> float:
+	return _stamina_component.stats.max_stamina
+
+
 func _update_stamina_state(delta: float) -> void:
 	var wants_to_run: bool = Input.is_action_pressed("run") and _input_direction != Vector2.ZERO
 	if wants_to_run and _stamina_component.has_stamina():

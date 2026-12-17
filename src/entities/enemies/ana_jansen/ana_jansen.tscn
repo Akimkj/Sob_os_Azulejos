@@ -183,6 +183,7 @@ script = ExtResource("4_7devg")
 unique_name_in_owner = true
 collision_mask = 2
 script = ExtResource("5_6vwqp")
+check_interval = 0.6
 owner_body = NodePath("..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PerceptionComponent" unique_id=628620293]
@@ -236,7 +237,8 @@ script = ExtResource("6_gg0m5")
 body = NodePath("..")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1956863949]
-path_desired_distance = 62.34
+path_desired_distance = 75.0
+target_desired_distance = 58.0
 
 [node name="NavigationMovementComponent" type="Node" parent="." unique_id=7214180 node_paths=PackedStringArray("body", "agent")]
 unique_name_in_owner = true
