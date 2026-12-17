@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
 [ext_resource type="PackedScene" uid="uid://dvhcs375of1ft" path="res://ana_jansen.tscn" id="13_3j8bk"]
 [ext_resource type="AudioStream" uid="uid://bq1nrfwtx0t87" path="res://src/audios/lachm-sound-ambience-sonido-ambiente-25-14214.mp3" id="15_fgk31"]
+[ext_resource type="AudioStream" uid="uid://cq55exfyepjng" path="res://src/audios/freesound_community-small-fountain-7073.mp3" id="16_ylbsj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
 size = Vector2(257, 176)
@@ -249,6 +250,14 @@ scale = Vector2(0.4, 0.4)
 stream = ExtResource("15_fgk31")
 volume_db = -15.0
 autoplay = true
+
+[node name="FonteRibeiraoAudio" type="AudioStreamPlayer2D" parent="." unique_id=1320248411]
+position = Vector2(1900, -1025)
+rotation = -0.034906585
+stream = ExtResource("16_ylbsj")
+volume_db = 17.558
+autoplay = true
+max_distance = 350.0
 
 [editable path="InteractableDocument"]
 [editable path="InteractableDocument2"]
