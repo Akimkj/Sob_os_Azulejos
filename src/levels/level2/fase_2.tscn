@@ -162,6 +162,12 @@ position = Vector2(-1858, 253)
 scale = Vector2(2, 2)
 texture = ExtResource("8_lbrld")
 
+[node name="Ponte6" type="Sprite2D" parent="." unique_id=1434271450]
+z_index = 2
+position = Vector2(-1275, -95)
+scale = Vector2(2, 2)
+texture = ExtResource("8_lbrld")
+
 [node name="Ponte5" type="Sprite2D" parent="." unique_id=288210882]
 z_index = 2
 position = Vector2(-1814, -102)
@@ -194,21 +200,25 @@ scale = Vector2(2, 2)
 texture = ExtResource("10_bq05x")
 
 [node name="Pilar" type="Sprite2D" parent="." unique_id=474144454]
+z_index = 2
 position = Vector2(-315, 1398)
 scale = Vector2(2, 2)
 texture = ExtResource("11_3d4l6")
 
 [node name="Pilar2" type="Sprite2D" parent="." unique_id=35709923]
+z_index = 2
 position = Vector2(-137, 1402)
 scale = Vector2(2, 2)
 texture = ExtResource("11_3d4l6")
 
 [node name="Pilar3" type="Sprite2D" parent="." unique_id=913303196]
+z_index = 2
 position = Vector2(354, 1402)
 scale = Vector2(2, 2)
 texture = ExtResource("11_3d4l6")
 
 [node name="Pilar4" type="Sprite2D" parent="." unique_id=1059093101]
+z_index = 2
 position = Vector2(534, 1400)
 scale = Vector2(2, 2)
 texture = ExtResource("11_3d4l6")
