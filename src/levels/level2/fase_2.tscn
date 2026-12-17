@@ -3,14 +3,28 @@
 [ext_resource type="Texture2D" uid="uid://m2jx41gvgl1l" path="res://src/assets/tilesets/fase_2/cenario/mapa_fase2.jpeg" id="1_a52lr"]
 [ext_resource type="PackedScene" uid="uid://uxthnwhxqf1e" path="res://src/entities/player/Player.tscn" id="2_8gtgc"]
 [ext_resource type="PackedScene" uid="uid://xef0vrk5tl6j" path="res://src/entities/enemies/cobra/trecho_cobra.tscn" id="3_b0jfh"]
+[ext_resource type="Texture2D" uid="uid://ydf7ag2ufkgb" path="res://src/assets/tilesets/fase_2/cenario/altar.png" id="3_rpm38"]
 [ext_resource type="PackedScene" uid="uid://vx3ssy4r2o4e" path="res://src/entities/enemies/cobra/trecho_cobra_vertical.tscn" id="4_6x4ov"]
+[ext_resource type="Texture2D" uid="uid://qkj3cgb358oa" path="res://src/assets/tilesets/fase_2/cenario/bau01.png" id="4_sc4do"]
 [ext_resource type="Texture2D" uid="uid://c1lx58t3n3xq0" path="res://src/assets/tilesets/fase_2/cenario/sobreposicao.png" id="5_6x4ov"]
 [ext_resource type="PackedScene" uid="uid://kbqdlepeeat7" path="res://src/entities/enemies/cobra/trecho_cobra_curva.tscn" id="5_ijmop"]
+[ext_resource type="Texture2D" uid="uid://cby72kangugmh" path="res://src/assets/tilesets/fase_2/cenario/bau02.png" id="5_ov5x5"]
+[ext_resource type="Texture2D" uid="uid://3d7p6pr23gqh" path="res://src/assets/tilesets/fase_2/cenario/bau03.png" id="6_cuumj"]
 [ext_resource type="Texture2D" uid="uid://cv1u8tmsk1hgi" path="res://src/assets/tilesets/fase_2/cenario/image.png" id="6_ijmop"]
+[ext_resource type="Texture2D" uid="uid://ceqc5f42pcuus" path="res://src/assets/tilesets/fase_2/cenario/bau04.png" id="7_duu5m"]
 [ext_resource type="Texture2D" uid="uid://bsadobsf4jc6b" path="res://src/assets/tilesets/fase_2/cenario/barreira.png" id="7_fy0ot"]
 [ext_resource type="Texture2D" uid="uid://dsy4b0lvylvsc" path="res://src/assets/tilesets/fase_2/cenario/ponte.png" id="8_lbrld"]
+[ext_resource type="Texture2D" uid="uid://cyycdqisgs2fr" path="res://src/assets/tilesets/fase_2/cenario/bau05.png" id="8_m8840"]
+[ext_resource type="Texture2D" uid="uid://ddl54l3jld0ud" path="res://src/assets/tilesets/fase_2/cenario/bau06.png" id="9_xylli"]
 [ext_resource type="Texture2D" uid="uid://bnkljlb4pyt7l" path="res://src/assets/tilesets/fase_2/cenario/corrimao.png" id="10_bq05x"]
 [ext_resource type="Texture2D" uid="uid://caejcy8iycoly" path="res://src/assets/tilesets/fase_2/cenario/pilar.png" id="11_3d4l6"]
+[ext_resource type="Texture2D" uid="uid://dgt1rv3ew0x63" path="res://src/assets/tilesets/fase_2/cenario/fonte.png" id="12_wucnt"]
+[ext_resource type="Texture2D" uid="uid://cd0itor6caku7" path="res://src/assets/tilesets/fase_2/cenario/porta.png" id="20_wjyal"]
+[ext_resource type="Texture2D" uid="uid://byo12p3w2owli" path="res://src/assets/tilesets/fase_2/cenario/vela.png" id="21_pagjm"]
+[ext_resource type="Texture2D" uid="uid://ibfg6amo605e" path="res://src/assets/tilesets/fase_2/cenario/vela (1).png" id="22_4u133"]
+[ext_resource type="Texture2D" uid="uid://bdx1ga5nv0vsm" path="res://src/assets/tilesets/fase_2/cenario/base.png" id="23_3lcnu"]
+[ext_resource type="Texture2D" uid="uid://lnkwburldjdb" path="res://src/assets/tilesets/fase_2/cenario/base2.png" id="24_6cnv6"]
+[ext_resource type="Texture2D" uid="uid://cq7eirm70abif" path="res://src/assets/tilesets/fase_2/cenario/porta-cobra.png" id="25_sc4do"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_21wo2"]
 radius = 73.68175
@@ -28,7 +42,7 @@ size = Vector2(407.5, 296)
 size = Vector2(139.92752, 260.41803)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_24ym7"]
-size = Vector2(538, 652)
+size = Vector2(538, 468)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b3lak"]
 size = Vector2(154, 349.5)
@@ -89,12 +103,59 @@ position = Vector2(-1135, -686)
 shape = SubResource("RectangleShape2D_24ym7")
 
 [node name="CollisionShape2D9" type="CollisionShape2D" parent="ColisoesCenario" unique_id=142289627]
-position = Vector2(-718, -323)
+position = Vector2(-713, -259)
 shape = SubResource("RectangleShape2D_24ym7")
 
 [node name="CollisionShape2D10" type="CollisionShape2D" parent="ColisoesCenario" unique_id=1832229475]
 position = Vector2(-1053, -466.75)
 shape = SubResource("RectangleShape2D_b3lak")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="ColisoesCenario" unique_id=1471587165]
+position = Vector2(-109.61096, -68.08487)
+scale = Vector2(0.93449557, 0.36210445)
+polygon = PackedVector2Array(-1163, -101, -1917, -91, -1947.9911, 253.85011, -1801.388, 253.85011, -1774, -4, -1289.8821, 3.294921, -1279.181, 400.67133, -1112.2461, 356.48517, -1136.8583, -78.051445)
+
+[node name="Altar" type="Sprite2D" parent="ColisoesCenario" unique_id=260190174]
+z_index = 2
+position = Vector2(121, 1489)
+scale = Vector2(2, 2)
+texture = ExtResource("3_rpm38")
+
+[node name="Bau01" type="Sprite2D" parent="ColisoesCenario" unique_id=662806016]
+z_index = 2
+position = Vector2(908, -504)
+scale = Vector2(2, 2)
+texture = ExtResource("4_sc4do")
+
+[node name="Bau02" type="Sprite2D" parent="ColisoesCenario" unique_id=65394754]
+z_index = 2
+position = Vector2(1092, -389)
+scale = Vector2(2, 2)
+texture = ExtResource("5_ov5x5")
+
+[node name="Bau03" type="Sprite2D" parent="ColisoesCenario" unique_id=1802486351]
+z_index = 2
+position = Vector2(1323, -491)
+scale = Vector2(2, 2)
+texture = ExtResource("6_cuumj")
+
+[node name="Bau04" type="Sprite2D" parent="ColisoesCenario" unique_id=1280332959]
+z_index = 2
+position = Vector2(1546, -389)
+scale = Vector2(2, 2)
+texture = ExtResource("7_duu5m")
+
+[node name="Bau05" type="Sprite2D" parent="ColisoesCenario" unique_id=1307359025]
+z_index = 2
+position = Vector2(1749, -503)
+scale = Vector2(2, 2)
+texture = ExtResource("8_m8840")
+
+[node name="Bau06" type="Sprite2D" parent="ColisoesCenario" unique_id=329288862]
+z_index = 2
+position = Vector2(1979, -742)
+scale = Vector2(2, 2)
+texture = ExtResource("9_xylli")
 
 [node name="TrechoCobraCurva" parent="." unique_id=548411500 instance=ExtResource("5_ijmop")]
 z_index = 2
@@ -113,6 +174,10 @@ scale = Vector2(0.5, 0.5)
 
 [node name="TrechoCobra" parent="." unique_id=1336771620 instance=ExtResource("3_b0jfh")]
 position = Vector2(-1355, 730)
+scale = Vector2(0.5, 0.5)
+
+[node name="TrechoCobra4" parent="." unique_id=1929945321 instance=ExtResource("3_b0jfh")]
+position = Vector2(1513, -49)
 scale = Vector2(0.5, 0.5)
 
 [node name="TrechoCobra2" parent="." unique_id=879082153 instance=ExtResource("3_b0jfh")]
@@ -136,16 +201,25 @@ scale = Vector2(2, 2)
 texture = ExtResource("5_6x4ov")
 
 [node name="Sobreposicao3" type="Sprite2D" parent="." unique_id=2069650999]
+z_index = 2
 position = Vector2(703, 124)
 scale = Vector2(2, 2)
 texture = ExtResource("5_6x4ov")
 
+[node name="Sobreposicao6" type="Sprite2D" parent="." unique_id=1910803118]
+z_index = 2
+position = Vector2(787, -800)
+scale = Vector2(2, 2)
+texture = ExtResource("5_6x4ov")
+
 [node name="Sobreposicao4" type="Sprite2D" parent="." unique_id=2130376530]
+z_index = 2
 position = Vector2(1246, 123)
 scale = Vector2(2, 2)
 texture = ExtResource("5_6x4ov")
 
 [node name="Sobreposicao5" type="Sprite2D" parent="." unique_id=1969708811]
+z_index = 2
 position = Vector2(789, -804)
 scale = Vector2(2, 2)
 texture = ExtResource("5_6x4ov")
@@ -185,7 +259,7 @@ position = Vector2(-1821.0001, -31)
 scale = Vector2(0.6, 0.6)
 
 [node name="Barreira" type="Sprite2D" parent="." unique_id=960205480]
-position = Vector2(-1798, -135)
+position = Vector2(-1802, -131)
 scale = Vector2(2, 2)
 texture = ExtResource("7_fy0ot")
 
@@ -222,3 +296,45 @@ z_index = 2
 position = Vector2(534, 1400)
 scale = Vector2(2, 2)
 texture = ExtResource("11_3d4l6")
+
+[node name="Fonte" type="Sprite2D" parent="." unique_id=625715611]
+z_index = 2
+position = Vector2(-1546, 132)
+scale = Vector2(2, 2)
+texture = ExtResource("12_wucnt")
+
+[node name="Porta" type="Sprite2D" parent="." unique_id=1319976710]
+z_index = 2
+position = Vector2(125, -365)
+scale = Vector2(2, 2)
+texture = ExtResource("20_wjyal")
+
+[node name="Vela" type="Sprite2D" parent="." unique_id=1670545561]
+z_index = 2
+position = Vector2(-390, 359)
+scale = Vector2(2, 2)
+texture = ExtResource("21_pagjm")
+
+[node name="Vela(1)" type="Sprite2D" parent="." unique_id=286093693]
+z_index = 2
+position = Vector2(613, 359)
+scale = Vector2(2, 2)
+texture = ExtResource("22_4u133")
+
+[node name="Base" type="Sprite2D" parent="." unique_id=354643816]
+z_index = 2
+position = Vector2(600, -38)
+scale = Vector2(2, 2)
+texture = ExtResource("23_3lcnu")
+
+[node name="Base2" type="Sprite2D" parent="." unique_id=1669038781]
+z_index = 2
+position = Vector2(-372, -38)
+scale = Vector2(2, 2)
+texture = ExtResource("24_6cnv6")
+
+[node name="PortaCobra" type="Sprite2D" parent="." unique_id=376059012]
+z_index = 2
+position = Vector2(1527, -96)
+scale = Vector2(2, 2)
+texture = ExtResource("25_sc4do")
