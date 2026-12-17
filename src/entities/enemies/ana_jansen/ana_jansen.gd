@@ -8,7 +8,7 @@ var _last_known_player_position: Vector2
 @onready var _state_machine: StateMachineComponent = %StateMachineComponent
 @onready var _perception: PerceptionComponent = %PerceptionComponent
 @onready var _catch: CatchComponent = %CatchComponent
-@onready var _seek: SeekMovementComponent = %SeekMovementComponent
+@onready var _seek: NavigationMovementComponent = %NavigationMovementComponent
 @onready var _animation_component: AnimationComponent = %AnimationComponent
 @onready var _patrol_points_root: Node = %PatrolPoints
 @onready var _detection_sound: AudioStreamPlayer2D = %DetectionSound

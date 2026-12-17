@@ -59,7 +59,7 @@ size = Vector2(163, 29.5)
 size = Vector2(270, 47)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r8mak"]
-size = Vector2(86, 1529.5)
+size = Vector2(86, 1513)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ce4he"]
 size = Vector2(340, 132)
@@ -133,7 +133,7 @@ size = Vector2(179, 30)
 size = Vector2(318, 81)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_21wo2"]
-size = Vector2(17.47461, 29.25)
+size = Vector2(14.737305, 18.625)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_45epj"]
 size = Vector2(60, 25)
@@ -206,14 +206,14 @@ a = Vector2(-30.683105, -56.630493)
 b = Vector2(34.316895, 39.369507)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ojtqj"]
-radius = 16.0
+radius = 10.440307
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_n5ksq"]
 a = Vector2(-34, -76)
 b = Vector2(28, 13)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_jqsml"]
-radius = 16.124516
+radius = 13.152946
 
 [sub_resource type="Gradient" id="Gradient_jwx34"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -238,6 +238,11 @@ light_mode = 1
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a45rw"]
 load_path = "res://.godot/imported/CARTA_1 (1) (1).png-71c1c7d33964a0f80bdf386070a5706b.ctex"
 
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_70kxm"]
+vertices = PackedVector2Array(-722.8906, -1525.0781, 189, -1290.0078, 189, -987.90625, 72.02344, -986.9219, -32.921875, -987.28125, -43.460938, -987.46875, 920, -1082.3906, 977.22656, -1117.4922, 1030.2422, -1143.0938, 1173.0625, -1144, 1511.0313, -1146.0625, 1626, -261, 920, -744, 66, -931.53906, -35, -723.8906, 66, -860.9219, 68.17969, -729.21875, -40.132813, -342, 671.9531, -749, 699.71875, -749, 698.5781, -706.7578, 957.0781, -1291.5, 872.6172, -1288.9922, -831, -561.5703, -831, -1707.9219, -724.8906, -1707.0703, -721.1797, -990.03906, 248.07031, -1372.0391, 954.34375, -1369.0391, 1116, -1495.8906, 1116, -1548, 1626, -1548, 1509.9688, -1491.8984, 247.0625, -1517.0781, -790.77344, -488.78125, -717, -757.8203, -713.9375, -540.3672, -741.5078, -432.7578, -698.60156, -407.0078, -651.53906, -486.4297, -650.4297, -387.95313, -651.53125, -486.4297, -595.9219, -437.89063, -616.6328, -366.4375, -616.6328, -366.4297, -478.1328, -366.8125, -580.09375, -344.52344, -519.8828, -261, -398.52344, -342, 366.3125, -751.9922, 787.03125, -744)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5), PackedInt32Array(6, 7, 8, 9, 10, 11, 12), PackedInt32Array(4, 3, 13, 14), PackedInt32Array(14, 13, 15), PackedInt32Array(14, 15, 16, 17), PackedInt32Array(18, 19, 20), PackedInt32Array(21, 8, 7, 22), PackedInt32Array(23, 24, 25, 0, 26), PackedInt32Array(27, 28, 21, 22, 1), PackedInt32Array(29, 30, 31, 32), PackedInt32Array(32, 31, 11, 10), PackedInt32Array(0, 33, 27, 1), PackedInt32Array(0, 5, 26), PackedInt32Array(34, 23, 26, 35, 36, 37), PackedInt32Array(38, 37, 36, 39, 40), PackedInt32Array(40, 39, 41, 42, 43), PackedInt32Array(44, 43, 42, 45, 46), PackedInt32Array(47, 46, 45, 48), PackedInt32Array(11, 47, 48, 17), PackedInt32Array(11, 17, 16, 49, 20), PackedInt32Array(49, 18, 20), PackedInt32Array(12, 11, 20, 50)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-841, -1718, -715, -1717, -713, -1535, 257, -1527, 258, -1382, 964, -1379, 967, -1294, 1037, -1152, 964, -1120, 867, -1279, 199, -1280, 199, -978, 81, -977, -43.573578, -977.4719, -711, -980, -707, -758, -704, -545, -645, -494, -590, -446, -474, -376, -397, -352, -50, -352, -45, -724, -43, -978, 81, -977, 76, -931, 76, -861, 78, -740, 366, -762, 672, -759, 710, -759, 709, -722, 785, -754, 910, -754, 910, -1088, 1016, -1153, 1173, -1154, 1501, -1156, 1500, -1482, 1106, -1486, 1106, -1558, 1636, -1558, 1636, -251, 63.73828, -251.00006, -525, -251, -587, -337, -622, -358, -655, -379, -703, -398, -748, -425, -799, -483, -841, -559), PackedVector2Array(-702, -1453, 58, -1462, 58, -1270, 74, -1260, 73, -1114, -702, -1113), PackedVector2Array(93, -583, 251, -582, 363, -630, 700, -635, 774, -677, 777, -634, 1048, -633, 1050, -659, 1110, -630, 1112, -603, 1366, -599, 1368, -717, 1131, -703, 1032, -750, 1029, -1006, 1050, -1006, 1050, -1024, 1289, -1024, 1288, -798, 1368, -796, 1369, -1025, 1501, -1024, 1500, -366, 90, -369)])
+
 [node name="fase_1" type="Node2D" unique_id=451135186]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=728974252]
@@ -246,7 +251,7 @@ texture = ExtResource("2_pgfg1")
 metadata/_edit_lock_ = true
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=979688683]
-color = Color(1.2026263, 1.2026263, 1.6197081, 1)
+color = Color(0.15081976, 0.15081976, 0.21907826, 1)
 
 [node name="ColisaoCasarao" type="StaticBody2D" parent="." unique_id=1948962038]
 
@@ -278,7 +283,7 @@ position = Vector2(2024, 95.5)
 shape = SubResource("RectangleShape2D_avyy4")
 
 [node name="CollisionShape2D13" type="CollisionShape2D" parent="ColisaoCasarao" unique_id=557456361]
-position = Vector2(2265, -646.75)
+position = Vector2(2265, -638.5)
 shape = SubResource("RectangleShape2D_r8mak")
 
 [node name="CollisionShape2D14" type="CollisionShape2D" parent="ColisaoCasarao" unique_id=155071832]
@@ -294,6 +299,7 @@ position = Vector2(1559, -1305)
 shape = SubResource("RectangleShape2D_g4bpk")
 
 [node name="CollisionShape2D17" type="CollisionShape2D" parent="ColisaoCasarao" unique_id=1159342350]
+z_index = 3
 position = Vector2(-335.5, -894)
 shape = SubResource("RectangleShape2D_20l4q")
 
@@ -339,6 +345,7 @@ position = Vector2(1055.5, -782.5)
 shape = SubResource("RectangleShape2D_a83iy")
 
 [node name="CollisionShape2D19" type="CollisionShape2D" parent="ColisaoCasarao" unique_id=239759877]
+z_index = 3
 position = Vector2(748, -542)
 shape = SubResource("RectangleShape2D_e2qea")
 
@@ -347,6 +354,7 @@ position = Vector2(1082.5, -603)
 shape = SubResource("RectangleShape2D_klf0e")
 
 [node name="CollisionShape2D26" type="CollisionShape2D" parent="ColisaoCasarao" unique_id=974496092]
+z_index = 3
 position = Vector2(240, -964)
 shape = SubResource("RectangleShape2D_806m2")
 
@@ -427,7 +435,7 @@ position = Vector2(-8, 58)
 shape = SubResource("RectangleShape2D_21wo2")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=1908279605]
-position = Vector2(-14, -127)
+position = Vector2(14, -137)
 shape = SubResource("RectangleShape2D_21wo2")
 
 [node name="CollisionShape2D13" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=4467740]
@@ -435,7 +443,7 @@ position = Vector2(44, -130)
 shape = SubResource("RectangleShape2D_21wo2")
 
 [node name="CollisionShape2D14" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=1156647597]
-position = Vector2(1, -152)
+position = Vector2(2.3686523, -146.6875)
 shape = SubResource("RectangleShape2D_21wo2")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=408637167]
@@ -573,7 +581,7 @@ position = Vector2(1551.6831, -908.3695)
 shape = SubResource("SegmentShape2D_e2qea")
 
 [node name="CollisionShape2D23" type="CollisionShape2D" parent="colisaoEscadas" unique_id=1059471102]
-position = Vector2(1593, -877)
+position = Vector2(1592, -879)
 shape = SubResource("CircleShape2D_ojtqj")
 
 [node name="CollisionShape2D24" type="CollisionShape2D" parent="colisaoEscadas" unique_id=502661785]
@@ -581,11 +589,11 @@ position = Vector2(1568, -893)
 shape = SubResource("SegmentShape2D_n5ksq")
 
 [node name="CollisionShape2D25" type="CollisionShape2D" parent="colisaoEscadas" unique_id=1063554632]
-position = Vector2(1531, -966)
+position = Vector2(1537, -966)
 shape = SubResource("CircleShape2D_jqsml")
 
 [node name="CollisionShape2D26" type="CollisionShape2D" parent="colisaoEscadas" unique_id=1294660155]
-position = Vector2(1442, -937)
+position = Vector2(1438, -935)
 shape = SubResource("CircleShape2D_jqsml")
 
 [node name="CollisionShape2D27" type="CollisionShape2D" parent="colisaoEscadas" unique_id=759621748]
@@ -636,15 +644,143 @@ scale = Vector2(1.2646484, 1.1425781)
 texture = SubResource("GradientTexture2D_e0qa4")
 
 [node name="AnaJansen" parent="ElementosYSort" unique_id=478667534 instance=ExtResource("13_3j8bk")]
-position = Vector2(398.67072, -1678.401)
+position = Vector2(-843.51514, -1690.3782)
 
 [node name="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="0" unique_id=1870751388]
-position = Vector2(591, -359)
+visible = false
+position = Vector2(204, -716)
 gizmo_extents = 665.4
 
 [node name="Marker2D2" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="1" unique_id=198501615]
+visible = false
 position = Vector2(-207, -716)
 gizmo_extents = 905.0
+
+[node name="Marker2D3" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="2" unique_id=1904622100]
+visible = false
+position = Vector2(-207, -225)
+rotation = -0.8848819
+gizmo_extents = 412.6
+
+[node name="Marker2D4" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="3" unique_id=18320293]
+visible = false
+position = Vector2(112, 36)
+gizmo_extents = 467.0
+
+[node name="Marker2D5" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="4" unique_id=1617621689]
+visible = false
+position = Vector2(579, 36)
+gizmo_extents = 1000.0
+
+[node name="Marker2D6" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="5" unique_id=2078086155]
+visible = false
+position = Vector2(578, -366)
+gizmo_extents = 1000.0
+
+[node name="Marker2D7" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="6" unique_id=1836939120]
+visible = false
+position = Vector2(1541, -366)
+gizmo_extents = 474.3
+
+[node name="Marker2D8" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="7" unique_id=1178487622]
+visible = false
+position = Vector2(1541, -772)
+gizmo_extents = 689.4
+
+[node name="Marker2D9" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="8" unique_id=566443543]
+visible = false
+position = Vector2(2145, -772)
+gizmo_extents = 689.4
+
+[node name="Marker2D10" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="9" unique_id=1566278599]
+visible = false
+position = Vector2(2145, -1186)
+gizmo_extents = 689.4
+
+[node name="Marker2D11" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="10" unique_id=1933692158]
+visible = false
+position = Vector2(1781.7725, -1186.2224)
+gizmo_extents = 689.4
+
+[node name="Marker2D12" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="11" unique_id=1211056434]
+visible = false
+position = Vector2(2144.9219, -1185.9856)
+gizmo_extents = 689.4
+
+[node name="Marker2D13" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="12" unique_id=1453816141]
+visible = false
+position = Vector2(2144.8367, -772.04944)
+gizmo_extents = 689.4
+
+[node name="Marker2D14" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="13" unique_id=1683285588]
+visible = false
+position = Vector2(1629, -772)
+rotation = 0.8552113
+gizmo_extents = 689.4
+
+[node name="Marker2D15" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="14" unique_id=673250289]
+position = Vector2(1430.415, -1000.04895)
+gizmo_extents = 858.2
+
+[node name="Marker2D16" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="15" unique_id=351636846]
+position = Vector2(714, -1000)
+gizmo_extents = 858.2
+
+[node name="Marker2D17" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="16" unique_id=1687584137]
+position = Vector2(713.86145, -1164.469)
+gizmo_extents = 1000.0
+
+[node name="Marker2D18" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="17" unique_id=351940085]
+position = Vector2(-207.50772, -1164.1798)
+gizmo_extents = 1000.0
+
+[node name="Marker2D19" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="18" unique_id=1329421055]
+position = Vector2(-207, -716)
+gizmo_extents = 1000.0
+
+[node name="Marker2D20" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="19" unique_id=496726161]
+position = Vector2(578.56573, -716.69006)
+gizmo_extents = 1000.0
+
+[node name="Marker2D21" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="20" unique_id=1969385502]
+position = Vector2(578.4611, 35.671616)
+gizmo_extents = 1000.0
+
+[node name="Marker2D22" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="21" unique_id=1320253503]
+position = Vector2(1541, 36)
+gizmo_extents = 1000.0
+
+[node name="Marker2D23" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="22" unique_id=2093825675]
+position = Vector2(2145, 36)
+gizmo_extents = 1000.0
+
+[node name="Marker2D24" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="23" unique_id=1412778365]
+position = Vector2(2145, -431)
+gizmo_extents = 1000.0
+
+[node name="Marker2D25" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="24" unique_id=1178414149]
+position = Vector2(2145, -772)
+gizmo_extents = 1000.0
+
+[node name="Marker2D26" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="25" unique_id=837087352]
+position = Vector2(1540.5598, -772.70605)
+gizmo_extents = 1000.0
+
+[node name="Marker2D27" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="26" unique_id=1495042955]
+position = Vector2(1541, -366)
+gizmo_extents = 1000.0
+
+[node name="Marker2D28" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="27" unique_id=1657429124]
+position = Vector2(578.5017, -366.10583)
+gizmo_extents = 1000.0
+
+[node name="Marker2D29" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="28" unique_id=70764129]
+position = Vector2(579, -717)
+gizmo_extents = 1000.0
+
+[node name="Marker2D30" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="29" unique_id=819180547]
+position = Vector2(204, -715)
+gizmo_extents = 1000.0
 
 [node name="AnimatedSprite2D" parent="ElementosYSort/AnaJansen" index="4" unique_id=2023147605]
 animation = &"move_left"
@@ -719,12 +855,12 @@ text = "[F] PARA  INTERAGIR"
 horizontal_alignment = 1
 
 [node name="InteractableDocument2" parent="." unique_id=2069544852 instance=ExtResource("8_8hivq")]
-position = Vector2(-97, -767)
+position = Vector2(513.9339, -772.2355)
 document_image = ExtResource("10_you8c")
 
 [node name="Sprite2D" parent="InteractableDocument2" index="1" unique_id=1815295636]
-position = Vector2(6.630854, -52.50001)
-scale = Vector2(0.021230496, 0.023749994)
+position = Vector2(4.533036, -49.88227)
+scale = Vector2(0.02822322, 0.030294348)
 texture = ExtResource("10_you8c")
 
 [node name="Label" type="Label" parent="InteractableDocument2" unique_id=610102469]
@@ -776,11 +912,12 @@ scale = Vector2(0.8, 0.8)
 position = Vector2(1746, -1348)
 scale = Vector2(0.8, 0.8)
 
-[node name="ClueDocument" parent="." unique_id=9341352 instance=ExtResource("14_74nl7")]
-position = Vector2(-174.99997, -405)
+[node name="ClueDocument" parent="." unique_id=9341352 node_paths=PackedStringArray("ana_spawn_point") instance=ExtResource("14_74nl7")]
+position = Vector2(-161.00003, -718)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
 document_image = SubResource("CompressedTexture2D_a45rw")
+ana_spawn_point = NodePath("../SpawnPointAna")
 
 [node name="Label" type="Label" parent="ClueDocument" unique_id=727939432]
 material = SubResource("CanvasItemMaterial_fdm2o")
@@ -793,21 +930,21 @@ text = "[F] PARA  INTERAGIR"
 horizontal_alignment = 1
 
 [node name="ClueDocument2" parent="." unique_id=716787153 instance=ExtResource("14_74nl7")]
-position = Vector2(395.00006, -1184)
+position = Vector2(1108, -1037)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
 document_image = ExtResource("16_72ce5")
 clue_id = "bilhete_2"
 
 [node name="ClueDocument3" parent="." unique_id=1986391358 instance=ExtResource("14_74nl7")]
-position = Vector2(1419.0001, -464)
+position = Vector2(2193, -14)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
 document_image = ExtResource("17_lkr0w")
 clue_id = "bilhete_3"
 
 [node name="ClueDocument4" parent="." unique_id=1917479980 instance=ExtResource("14_74nl7")]
-position = Vector2(1349.0001, -798.99994)
+position = Vector2(1891, -958)
 scale = Vector2(0.1, 0.1)
 skew = 0.35604715
 document_image = ExtResource("18_ld62o")
@@ -1146,6 +1283,14 @@ z_index = 2
 position = Vector2(1901.0001, -1126)
 scale = Vector2(0.16308594, 0.15429685)
 texture = ExtResource("38_k53rx")
+
+[node name="SpawnPointAna" type="Marker2D" parent="." unique_id=445398070]
+position = Vector2(204, -715)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=236272885]
+visible = false
+position = Vector2(563, 320)
+navigation_polygon = SubResource("NavigationPolygon_70kxm")
 
 [editable path="ElementosYSort/AnaJansen"]
 [editable path="InteractableDocument"]

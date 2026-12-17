@@ -11,9 +11,10 @@
 [ext_resource type="Texture2D" uid="uid://klwf2ewk537s" path="res://src/assets/anaJansen/anaJansen.png" id="7_j3ccw"]
 [ext_resource type="Script" uid="uid://d2h1v4164538t" path="res://src/components/catch_component.gd" id="9_lgobv"]
 [ext_resource type="Script" uid="uid://cuhkmaxcvx1x4" path="res://src/components/animation_component.gd" id="10_gg0m5"]
+[ext_resource type="Script" uid="uid://dotxowtkkyk0k" path="res://src/components/navigation_movement_component.gd" id="12_7gm8u"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gg0m5"]
-radius = 510.00146
+radius = 497.51407
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7devg"]
 atlas = ExtResource("7_j3ccw")
@@ -151,7 +152,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6vwqp"]
-size = Vector2(152.45454, 124)
+size = Vector2(60, 50)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg0m5"]
 size = Vector2(145.45454, 116.31818)
@@ -212,7 +213,7 @@ animation = &"move_up"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128697424]
 unique_name_in_owner = true
-position = Vector2(0.7727279, -5)
+position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_6vwqp")
 
 [node name="CatchComponent" type="Area2D" parent="." unique_id=28672115]
@@ -233,3 +234,12 @@ sprite = NodePath("../AnimatedSprite2D")
 unique_name_in_owner = true
 script = ExtResource("6_gg0m5")
 body = NodePath("..")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1956863949]
+path_desired_distance = 62.34
+
+[node name="NavigationMovementComponent" type="Node" parent="." unique_id=7214180 node_paths=PackedStringArray("body", "agent")]
+unique_name_in_owner = true
+script = ExtResource("12_7gm8u")
+body = NodePath("..")
+agent = NodePath("../NavigationAgent2D")
