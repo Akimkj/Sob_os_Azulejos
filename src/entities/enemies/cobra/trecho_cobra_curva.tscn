@@ -1,10 +1,130 @@
 [gd_scene format=3 uid="uid://kbqdlepeeat7"]
 
 [ext_resource type="Texture2D" uid="uid://chabtbrcmhay" path="res://src/assets/tilesets/fase_2/cobra/corpo_cobra.png" id="1_ogx72"]
+[ext_resource type="Script" uid="uid://dow4p1rawqabh" path="res://src/entities/enemies/cobra/animacao_cobra_curva.gd" id="2_27yda"]
+
+[sub_resource type="Animation" id="Animation_ogx72"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(15, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_6o4by"]
+resource_name = "cobra_curba_mov"
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 50, -0.5, -7.5, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 5, -0.5, 0, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+
+[sub_resource type="Animation" id="Animation_gkvi7"]
+resource_name = "cobra_curva_mov"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(50, -0.25, 0, 0.25, 0, -25, -0.5, 12.5, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(-10.556, -0.25, 0, 0.25, 0, -11, -0.5, 0.07400004, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+
+[sub_resource type="Animation" id="Animation_27yda"]
+resource_name = "curva_cobra"
+length = 3.3666666
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 15, -0.5611111, -1.6666666, 0, 0),
+"times": PackedFloat32Array(0, 3.3666666)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 5, -0.5611111, 0, 0, 0),
+"times": PackedFloat32Array(0, 3.3666666)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6o4by"]
+_data = {
+&"RESET": SubResource("Animation_ogx72"),
+&"cobra_curba_mov": SubResource("Animation_6o4by"),
+&"cobra_curva_mov": SubResource("Animation_gkvi7"),
+&"curva_cobra": SubResource("Animation_27yda")
+}
 
 [node name="TrechoCobraCurva" type="Node2D" unique_id=548411500]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1595139263]
+position = Vector2(15, 5)
 texture = ExtResource("1_ogx72")
 region_enabled = true
 region_rect = Rect2(35, 180, 350, 180)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1088478368]
+libraries/ = SubResource("AnimationLibrary_6o4by")
+script = ExtResource("2_27yda")

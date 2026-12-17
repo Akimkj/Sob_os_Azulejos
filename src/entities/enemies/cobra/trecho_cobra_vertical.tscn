@@ -1,10 +1,75 @@
 [gd_scene format=3 uid="uid://vx3ssy4r2o4e"]
 
 [ext_resource type="Texture2D" uid="uid://chabtbrcmhay" path="res://src/assets/tilesets/fase_2/cobra/corpo_cobra.png" id="1_yq4c2"]
+[ext_resource type="Script" uid="uid://324abberpwt7" path="res://src/entities/enemies/cobra/animacao_cobra_vertical.gd" id="2_kvilh"]
+
+[sub_resource type="Animation" id="Animation_yq4c2"]
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 5, -0.5, 0, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 100, -0.5, -15.833333, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+
+[sub_resource type="Animation" id="Animation_kvilh"]
+resource_name = "cobra_descendo"
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 5, -0.5, 0, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 100, -0.5, -16.666666, 0, 0),
+"times": PackedFloat32Array(0, 3)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_c6b05"]
+_data = {
+&"RESET": SubResource("Animation_yq4c2"),
+&"cobra_descendo": SubResource("Animation_kvilh")
+}
 
 [node name="TrechoCobraVertical" type="Node2D" unique_id=1911834248]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1117823977]
+position = Vector2(5, 5)
 texture = ExtResource("1_yq4c2")
 region_enabled = true
 region_rect = Rect2(1180, 390, 140, 390)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1868044888]
+libraries/ = SubResource("AnimationLibrary_c6b05")
+script = ExtResource("2_kvilh")
