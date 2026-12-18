@@ -31,6 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://pfvesxh5b4pd" path="res://src/assets/diario/CARTA_3 (3) (1).png" id="29_wjyal"]
 [ext_resource type="Texture2D" uid="uid://biy7tn2qer7bm" path="res://src/assets/puzzles/CARTA_3 (2).png" id="30_pagjm"]
 [ext_resource type="Texture2D" uid="uid://3ub8qpu4fdco" path="res://src/assets/puzzles/Placa de Pedra Antiga em Pixel Art (1).png" id="31_4u133"]
+[ext_resource type="Script" uid="uid://cawq46vjdf7hp" path="res://src/levels/level2/inscricao_parede.gd" id="30_w8mo3"]
 [ext_resource type="Script" uid="uid://gsljvtmm801n" path="res://puzzle_botoes.gd" id="32_4u133"]
 [ext_resource type="Script" uid="uid://bxmrbhrlvslvw" path="res://botao_puzzle.gd" id="33_3lcnu"]
 [ext_resource type="Texture2D" uid="uid://c1f6px7j7joyv" path="res://src/assets/puzzles/Placa de Pedra com Lua Crescente (1).png" id="34_vix5m"]
@@ -40,6 +41,7 @@
 [ext_resource type="Texture2D" uid="uid://bvgrquffymo7n" path="res://src/assets/puzzles/Gemini_Generated_Image_59a03da7fa62bd30.jpeg" id="38_fi1jf"]
 [ext_resource type="Script" uid="uid://cpkuirq7l1qo7" path="res://src/levels/level2/area_2d.gd" id="39_hhcx7"]
 [ext_resource type="Texture2D" uid="uid://blh8imb78f0oy" path="res://src/assets/puzzles/Gemini_Generated_Image_829946c83d953e3b.jpeg" id="40_liug8"]
+[ext_resource type="Script" uid="uid://om48a8x517cc" path="res://src/levels/level2/objetivos_fase_2.gd" id="41_w8mo3"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_21wo2"]
 radius = 73.68175
@@ -66,10 +68,10 @@ size = Vector2(154, 349.5)
 size = Vector2(113.5, 64)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_3c2fn"]
-radius = 44.011364
+radius = 43.011627
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_fdm2o"]
-radius = 37.48333
+radius = 38.013157
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4u133"]
 radius = 49.0408
@@ -445,11 +447,10 @@ texture = ExtResource("29_wjyal")
 offset_right = 40.0
 offset_bottom = 23.0
 
-[node name="escritura_parade" type="Area2D" parent="." unique_id=176039956]
+[node name="escritura_parade" type="Area2D" parent="." unique_id=1379337251 node_paths=PackedStringArray("controlador_objetivos")]
 position = Vector2(1332, -971)
-script = ExtResource("26_cuumj")
-document_image = ExtResource("30_pagjm")
-metadata/_custom_type_script = "uid://gusa7a0ql687"
+script = ExtResource("30_w8mo3")
+controlador_objetivos = NodePath("../Objetivos_Fase2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="escritura_parade" unique_id=836957478]
 position = Vector2(7, -11)
@@ -458,7 +459,6 @@ shape = SubResource("RectangleShape2D_fdm2o")
 [node name="Sprite2D" type="Sprite2D" parent="escritura_parade" unique_id=14393134]
 position = Vector2(-2.9999733, -24.999996)
 scale = Vector2(0.10611986, 0.09087108)
-texture = ExtResource("31_4u133")
 
 [node name="Label" type="Label" parent="escritura_parade" unique_id=261862717]
 offset_right = 40.0
@@ -467,11 +467,12 @@ offset_bottom = 23.0
 [node name="PuzzleBotoes" type="Node2D" parent="." unique_id=1879090769 node_paths=PackedStringArray("azulejo_node")]
 position = Vector2(81, 111)
 script = ExtResource("32_4u133")
-azulejo_node = NodePath("Node2D")
+azulejo_node = NodePath("azulejo_01")
 
-[node name="Botao1" type="Area2D" parent="PuzzleBotoes" unique_id=1054721522]
+[node name="Botao1" type="Area2D" parent="PuzzleBotoes" unique_id=1054721522 node_paths=PackedStringArray("puzzle")]
 position = Vector2(1474, 62)
 script = ExtResource("33_3lcnu")
+puzzle = NodePath("..")
 
 [node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes/Botao1" unique_id=1100654098]
 position = Vector2(11.812448, 2.2499893)
@@ -486,9 +487,11 @@ shape = SubResource("CircleShape2D_3c2fn")
 position = Vector2(5, 24)
 stream = ExtResource("35_fi1jf")
 
-[node name="Botao2" type="Area2D" parent="PuzzleBotoes" unique_id=934708108]
+[node name="Botao2" type="Area2D" parent="PuzzleBotoes" unique_id=934708108 node_paths=PackedStringArray("puzzle")]
 position = Vector2(1496, 878)
 script = ExtResource("33_3lcnu")
+botao_id = 2
+puzzle = NodePath("..")
 
 [node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes/Botao2" unique_id=911887437]
 position = Vector2(3.4375095, 23.25002)
@@ -503,9 +506,11 @@ shape = SubResource("CircleShape2D_fdm2o")
 position = Vector2(-6, 10)
 stream = ExtResource("35_fi1jf")
 
-[node name="Botao3" type="Area2D" parent="PuzzleBotoes" unique_id=569366518]
+[node name="Botao3" type="Area2D" parent="PuzzleBotoes" unique_id=569366518 node_paths=PackedStringArray("puzzle")]
 position = Vector2(2214, 870)
 script = ExtResource("33_3lcnu")
+botao_id = 3
+puzzle = NodePath("..")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes/Botao3" unique_id=141439383]
 shape = SubResource("CircleShape2D_4u133")
@@ -520,63 +525,72 @@ position = Vector2(-10, 24)
 stream = ExtResource("35_fi1jf")
 volume_db = 14.58
 
-[node name="Node2D" type="Node2D" parent="PuzzleBotoes" unique_id=407947056]
+[node name="azulejo_01" type="Node2D" parent="PuzzleBotoes" unique_id=407947056]
 position = Vector2(2202, 61)
 
-[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes/Node2D" unique_id=171719387]
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes/azulejo_01" unique_id=171719387]
 position = Vector2(5.874934, 2.5000038)
 scale = Vector2(0.08813464, 0.08886719)
 texture = ExtResource("38_fi1jf")
 
-[node name="Area2D" type="Area2D" parent="PuzzleBotoes/Node2D" unique_id=1300172760]
+[node name="Area2D" type="Area2D" parent="PuzzleBotoes/azulejo_01" unique_id=1300172760]
 script = ExtResource("39_hhcx7")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes/Node2D/Area2D" unique_id=1560399994]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes/azulejo_01/Area2D" unique_id=1560399994]
 shape = SubResource("CircleShape2D_liug8")
 
 [node name="PuzzleBotoes2_colunas" type="Node2D" parent="." unique_id=498275147 node_paths=PackedStringArray("azulejo_node")]
 position = Vector2(81, 111)
 script = ExtResource("32_4u133")
-azulejo_node = NodePath("Node2D")
+azulejo_node = NodePath("azulejo_02")
 
-[node name="Botao1" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=581781427]
+[node name="Botao1" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=581781427 node_paths=PackedStringArray("puzzle")]
 position = Vector2(282, 984)
 script = ExtResource("33_3lcnu")
+botao_id = 11
+puzzle = NodePath("..")
+feedback_por_som = true
 
 [node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/Botao1" unique_id=1262417462]
 position = Vector2(-168.00003, -3.999995)
 scale = Vector2(0.06568974, 0.06738437)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/Botao1" unique_id=1683535227]
-position = Vector2(3, 12)
+position = Vector2(2, 25)
 shape = SubResource("CircleShape2D_3c2fn")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/Botao1" unique_id=272730399]
 position = Vector2(-2, 28)
 stream = ExtResource("35_fi1jf")
 
-[node name="Botao2" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=92170506]
+[node name="Botao2" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=92170506 node_paths=PackedStringArray("puzzle")]
 position = Vector2(459, 1002)
 script = ExtResource("33_3lcnu")
+botao_id = 12
+puzzle = NodePath("..")
+feedback_por_som = true
 
 [node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/Botao2" unique_id=198865459]
 position = Vector2(-113.99999, 38.00002)
 scale = Vector2(0.06788279, 0.06738437)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/Botao2" unique_id=454318034]
-position = Vector2(-4, 8)
+position = Vector2(5, 7)
 shape = SubResource("CircleShape2D_fdm2o")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/Botao2" unique_id=655037980]
 position = Vector2(-6, 10)
 stream = ExtResource("35_fi1jf")
 
-[node name="Botao3" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=1146558541]
+[node name="Botao3" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=1146558541 node_paths=PackedStringArray("puzzle")]
 position = Vector2(-375, 1321)
 script = ExtResource("33_3lcnu")
+botao_id = 13
+puzzle = NodePath("..")
+feedback_por_som = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/Botao3" unique_id=1682274454]
-position = Vector2(-14, -3)
+position = Vector2(-10, 5)
 shape = SubResource("CircleShape2D_4u133")
 
 [node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/Botao3" unique_id=609568299]
@@ -588,18 +602,154 @@ position = Vector2(-10, 40)
 stream = ExtResource("35_fi1jf")
 volume_db = 14.58
 
-[node name="Node2D" type="Node2D" parent="PuzzleBotoes2_colunas" unique_id=1513306172]
+[node name="botao_falso_01" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=931971748 node_paths=PackedStringArray("som_botao")]
+position = Vector2(-205, 1015)
+script = ExtResource("33_3lcnu")
+botao_id = 13
+conta_para_puzzle = false
+permitir_repetir_som = false
+feedback_por_som = true
+som_botao = NodePath("AudioStreamPlayer2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/botao_falso_01" unique_id=1949757023]
+position = Vector2(-3, -10)
+shape = SubResource("CircleShape2D_4u133")
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/botao_falso_01" unique_id=197827478]
+position = Vector2(-221.99997, -55.00003)
+scale = Vector2(0.0758573, 0.08213715)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/botao_falso_01" unique_id=1232435727]
+position = Vector2(-10, 40)
+stream = ExtResource("35_fi1jf")
+volume_db = 14.58
+
+[node name="botao_falso_02" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=1755426942 node_paths=PackedStringArray("som_botao")]
+position = Vector2(-384, 1013)
+script = ExtResource("33_3lcnu")
+botao_id = 13
+conta_para_puzzle = false
+permitir_repetir_som = false
+feedback_por_som = true
+som_botao = NodePath("AudioStreamPlayer2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/botao_falso_02" unique_id=645835356]
+position = Vector2(-1, 5)
+shape = SubResource("CircleShape2D_4u133")
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/botao_falso_02" unique_id=613310052]
+position = Vector2(-221.99997, -55.00003)
+scale = Vector2(0.0758573, 0.08213715)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/botao_falso_02" unique_id=1224886787]
+position = Vector2(-10, 40)
+stream = ExtResource("35_fi1jf")
+volume_db = 14.58
+
+[node name="botao_falso_03" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=491798148 node_paths=PackedStringArray("som_botao")]
+position = Vector2(-215, 1317)
+script = ExtResource("33_3lcnu")
+botao_id = 13
+conta_para_puzzle = false
+permitir_repetir_som = false
+feedback_por_som = true
+som_botao = NodePath("AudioStreamPlayer2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/botao_falso_03" unique_id=1275446898]
+position = Vector2(11, 2)
+shape = SubResource("CircleShape2D_4u133")
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/botao_falso_03" unique_id=1442541169]
+position = Vector2(-221.99997, -55.00003)
+scale = Vector2(0.0758573, 0.08213715)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/botao_falso_03" unique_id=335415559]
+position = Vector2(-10, 40)
+stream = ExtResource("35_fi1jf")
+volume_db = 14.58
+
+[node name="botao_falso_04" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=1522056933 node_paths=PackedStringArray("som_botao")]
+position = Vector2(-215, 1317)
+script = ExtResource("33_3lcnu")
+botao_id = 13
+conta_para_puzzle = false
+permitir_repetir_som = false
+feedback_por_som = true
+som_botao = NodePath("AudioStreamPlayer2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/botao_falso_04" unique_id=1095380903]
+position = Vector2(11, 2)
+shape = SubResource("CircleShape2D_4u133")
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/botao_falso_04" unique_id=54813715]
+position = Vector2(-221.99997, -55.00003)
+scale = Vector2(0.0758573, 0.08213715)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/botao_falso_04" unique_id=1201933401]
+position = Vector2(-10, 40)
+stream = ExtResource("35_fi1jf")
+volume_db = 14.58
+
+[node name="botao_falso_05" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=1502278943 node_paths=PackedStringArray("som_botao")]
+position = Vector2(285, 1322)
+script = ExtResource("33_3lcnu")
+botao_id = 13
+conta_para_puzzle = false
+permitir_repetir_som = false
+feedback_por_som = true
+som_botao = NodePath("AudioStreamPlayer2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/botao_falso_05" unique_id=329537158]
+position = Vector2(-1, -1)
+shape = SubResource("CircleShape2D_4u133")
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/botao_falso_05" unique_id=1818301536]
+position = Vector2(-221.99997, -55.00003)
+scale = Vector2(0.0758573, 0.08213715)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/botao_falso_05" unique_id=1199042679]
+position = Vector2(3, 45)
+stream = ExtResource("35_fi1jf")
+volume_db = 14.58
+
+[node name="botao_falso_06" type="Area2D" parent="PuzzleBotoes2_colunas" unique_id=2043048518 node_paths=PackedStringArray("som_botao")]
+position = Vector2(471, 1326)
+script = ExtResource("33_3lcnu")
+botao_id = 13
+conta_para_puzzle = false
+permitir_repetir_som = false
+feedback_por_som = true
+som_botao = NodePath("AudioStreamPlayer2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/botao_falso_06" unique_id=976550620]
+position = Vector2(2, 4)
+shape = SubResource("CircleShape2D_4u133")
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/botao_falso_06" unique_id=1261854326]
+position = Vector2(-221.99997, -55.00003)
+scale = Vector2(0.0758573, 0.08213715)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="PuzzleBotoes2_colunas/botao_falso_06" unique_id=733895829]
+position = Vector2(3, 45)
+stream = ExtResource("35_fi1jf")
+volume_db = 14.58
+
+[node name="azulejo_02" type="Node2D" parent="PuzzleBotoes2_colunas" unique_id=1513306172]
 position = Vector2(39, 1139)
 
-[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/Node2D" unique_id=792972747]
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleBotoes2_colunas/azulejo_02" unique_id=792972747]
 position = Vector2(-1.0000305, -0.9999924)
 scale = Vector2(0.08813464, 0.08886719)
 texture = ExtResource("40_liug8")
 
-[node name="Area2D" type="Area2D" parent="PuzzleBotoes2_colunas/Node2D" unique_id=1918391187]
+[node name="Area2D" type="Area2D" parent="PuzzleBotoes2_colunas/azulejo_02" unique_id=1918391187]
 position = Vector2(-8, 48)
 script = ExtResource("39_hhcx7")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/Node2D/Area2D" unique_id=125269734]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuzzleBotoes2_colunas/azulejo_02/Area2D" unique_id=125269734]
 position = Vector2(11, -53)
 shape = SubResource("CircleShape2D_liug8")
+
+[node name="Objetivos_Fase2" type="Node" parent="." unique_id=755724286]
+script = ExtResource("41_w8mo3")
+objetivo_pos_inscricoes = "Interagir com os botoes da sala"
