@@ -19,7 +19,7 @@ var mission_canvas: CanvasLayer
 
 func _ready() -> void:
 	EventBus.clue_found.connect(register_clue)
-	key_item = get_tree().current_scene.get_node("KeyItem")
+	key_item = get_tree().current_scene.get_node_or_null("KeyItem")
 	_create_mission_panel()
 	_update_panel()
 
