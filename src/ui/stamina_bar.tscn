@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bepcggcd3kqj0"]
+
+[ext_resource type="Script" uid="uid://bvo76uvcmjee5" path="res://src/ui/stamina_bar.gd" id="1_nwg5c"]
+
+[sub_resource type="GDScript" id="GDScript_yh2av"]
+script/source = "extends ProgressBar
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="StaminaBar" type="Control" unique_id=67097469]
+layout_mode = 3
+anchor_right = 0.15300001
+anchor_bottom = 0.040000003
+offset_right = -176.25601
+offset_bottom = -25.920002
+script = ExtResource("1_nwg5c")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1582077122]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 179.0
+offset_bottom = 27.0
+script = SubResource("GDScript_yh2av")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1ki5hkuvtwg1"
-path="res://.godot/imported/clue4.jpg-d8060252a79b3ce28c06d4b2252aada1.ctex"
+uid="uid://buohwyqp6utqp"
+path="res://.godot/imported/telhado_24.png-16e539997f086e987f9c74e4e69e6685.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/clues/clue4.jpg"
-dest_files=["res://.godot/imported/clue4.jpg-d8060252a79b3ce28c06d4b2252aada1.ctex"]
+source_file="res://src/assets/tilesets/fase_1/telhados/telhado_24.png"
+dest_files=["res://.godot/imported/telhado_24.png-16e539997f086e987f9c74e4e69e6685.ctex"]
 
 [params]
 

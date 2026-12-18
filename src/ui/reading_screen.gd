@@ -11,7 +11,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		_close()
 		get_viewport().set_input_as_handled()
 
-func _on_document_interacted(document_image: Texture2D) -> void:
+func _on_document_interacted(document_image: Texture2D, _ana_spawn_position: Variant = null) -> void:
 	image_rect.texture = document_image
 	show()
 
