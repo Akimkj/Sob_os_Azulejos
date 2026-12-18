@@ -12,6 +12,10 @@
 [ext_resource type="Script" uid="uid://d2h1v4164538t" path="res://src/components/catch_component.gd" id="9_lgobv"]
 [ext_resource type="Script" uid="uid://cuhkmaxcvx1x4" path="res://src/components/animation_component.gd" id="10_gg0m5"]
 [ext_resource type="Script" uid="uid://dotxowtkkyk0k" path="res://src/components/navigation_movement_component.gd" id="12_7gm8u"]
+[ext_resource type="AudioStream" uid="uid://batv42u4ukip4" path="res://src/audios/som_perseguicao.mp3" id="13_bdhdi"]
+[ext_resource type="AudioStream" uid="uid://cqlqu2watlots" path="res://src/audios/gritos_ana_jansen.mp3" id="14_0mird"]
+[ext_resource type="Script" uid="uid://dwl3wtoerxyx0" path="res://src/components/random_sound_component.gd" id="15_2va4b"]
+[ext_resource type="Script" uid="uid://dvd2ko0rmgbt6" path="res://src/core/data/random_sound_stats.gd" id="16_wsrs6"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gg0m5"]
 radius = 497.51407
@@ -155,7 +159,11 @@ animations = [{
 size = Vector2(60, 50)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg0m5"]
-size = Vector2(145.45454, 116.31818)
+size = Vector2(119, 104.61363)
+
+[sub_resource type="Resource" id="Resource_wyuf7"]
+script = ExtResource("16_wsrs6")
+metadata/_custom_type_script = "uid://dvd2ko0rmgbt6"
 
 [node name="AnaJansen" type="CharacterBody2D" unique_id=478667534]
 collision_layer = 8
@@ -204,13 +212,10 @@ unique_name_in_owner = true
 
 [node name="Marker2D4" type="Marker2D" parent="PatrolPoints" unique_id=18320293]
 
-[node name="DetectionSound" type="AudioStreamPlayer2D" parent="." unique_id=116923522]
-unique_name_in_owner = true
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2023147605]
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_7devg")
-animation = &"move_up"
+animation = &"move_right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128697424]
 unique_name_in_owner = true
@@ -219,10 +224,11 @@ shape = SubResource("RectangleShape2D_6vwqp")
 
 [node name="CatchComponent" type="Area2D" parent="." unique_id=28672115]
 unique_name_in_owner = true
+collision_mask = 2
 script = ExtResource("9_lgobv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CatchComponent" unique_id=723842856]
-position = Vector2(0.9090947, -4.5454545)
+position = Vector2(-5.500001, 1.3068175)
 shape = SubResource("RectangleShape2D_gg0m5")
 debug_color = Color(0.8325039, 0.30546412, 0.6287659, 0.41960785)
 
@@ -245,3 +251,24 @@ unique_name_in_owner = true
 script = ExtResource("12_7gm8u")
 body = NodePath("..")
 agent = NodePath("../NavigationAgent2D")
+
+[node name="DetectionSound" type="AudioStreamPlayer2D" parent="." unique_id=368024112]
+unique_name_in_owner = true
+stream = ExtResource("13_bdhdi")
+autoplay = true
+max_distance = 1200.0
+attenuation = 1.5
+
+[node name="ScreamSound" type="AudioStreamPlayer2D" parent="." unique_id=2146201524]
+unique_name_in_owner = true
+stream = ExtResource("14_0mird")
+max_distance = 1300.0
+attenuation = 1.7
+
+[node name="RandomScreamComponent" type="Node" parent="." unique_id=378360595 node_paths=PackedStringArray("audio_player")]
+unique_name_in_owner = true
+script = ExtResource("15_2va4b")
+stats = SubResource("Resource_wyuf7")
+audio_player = NodePath("../ScreamSound")
+
+[node name="Timer" type="Timer" parent="RandomScreamComponent" unique_id=567796290]

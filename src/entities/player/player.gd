@@ -11,6 +11,7 @@ var _input_direction: Vector2 = Vector2.ZERO
 var _is_running: bool = false
 var _is_reading: bool = false
 var _pending_ana_spawn_position: Variant = null
+var _has_triggered_ana_sighting: bool = false
 
 @onready var _movement_component: MovementComponent = $MovementComponent
 @onready var _stamina_component: StaminaComponent = $StaminaComponent
@@ -19,9 +20,12 @@ var _pending_ana_spawn_position: Variant = null
 @onready var _hide_component: HideComponent = %HideComponent
 @onready var _hiding_detector: HidingDetectorComponent = %HidingDetectorComponent
 @onready var _sprite: AnimatedSprite2D = %AnimatedSprite2D
+@onready var passos_audio: AudioStreamPlayer = $PassosAudio
+@onready var passos_timer: Timer = $PassosTimer
 
 
 func _ready() -> void:
+	passos_timer.timeout.connect(_on_passos_timer_timeout)
 	_stamina_component.stamina_changed.connect(_on_stamina_component_stamina_changed)
 	_stamina_component.stamina_depleted.connect(_on_stamina_component_stamina_depleted)
 	_stamina_component.stamina_restored.connect(_on_stamina_component_stamina_restored)
@@ -36,6 +40,7 @@ func _physics_process(delta: float) -> void:
 	if _is_reading:
 		velocity = Vector2.ZERO
 		_animation_component.update(Vector2.ZERO, "idle")
+		passos_timer.stop()
 		return
 
 	_input_direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
@@ -43,6 +48,7 @@ func _physics_process(delta: float) -> void:
 	var current_speed: float = _movement_component.stats.run_speed if _is_running else _movement_component.stats.move_speed
 	_movement_component.move(_input_direction, current_speed, delta)
 	_update_animation()
+	_update_footsteps()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -86,14 +92,16 @@ func _update_animation() -> void:
 
 func _on_document_interacted(_document_image: Texture2D = null, ana_spawn_position: Variant = null) -> void:
 	_is_reading = true
-	_pending_ana_spawn_position = ana_spawn_position
+	if not _has_triggered_ana_sighting:
+		_pending_ana_spawn_position = ana_spawn_position
 
 
 func _on_reading_screen_closed() -> void:
 	_is_reading = false
-	if _pending_ana_spawn_position != null:
+	if not _has_triggered_ana_sighting and _pending_ana_spawn_position != null:
+		_has_triggered_ana_sighting = true
 		EventBus.ana_jansen_first_sighting_triggered.emit(_pending_ana_spawn_position, self)
-		_pending_ana_spawn_position = null
+	_pending_ana_spawn_position = null
 
 
 func _on_hide_state_changed(is_hidden: bool) -> void:
@@ -110,3 +118,25 @@ func _on_stamina_component_stamina_depleted() -> void:
 
 func _on_stamina_component_stamina_restored() -> void:
 	stamina_restored.emit()
+
+
+func _update_footsteps() -> void:
+	if _input_direction != Vector2.ZERO:
+		var novo_tempo: float = 0.26 if _is_running else 0.55
+		passos_audio.volume_db = -20.0
+
+		if not is_equal_approx(passos_timer.wait_time, novo_tempo):
+			passos_timer.wait_time = novo_tempo
+			if not passos_timer.is_stopped():
+				passos_timer.start()
+
+		if passos_timer.is_stopped():
+			_on_passos_timer_timeout()
+			passos_timer.start()
+	else:
+		passos_timer.stop()
+
+
+func _on_passos_timer_timeout() -> void:
+	passos_audio.pitch_scale = randf_range(0.92, 1.08)
+	passos_audio.play(0.15)

@@ -29,6 +29,8 @@
 [ext_resource type="Texture2D" uid="uid://bdbhs1igmbkms" path="res://src/assets/diario/CARTA_3 (5).png" id="27_duu5m"]
 [ext_resource type="Texture2D" uid="uid://b7qt3ah1okgob" path="res://src/assets/diario/CARTA_3 (2) (1).png" id="28_duu5m"]
 [ext_resource type="Texture2D" uid="uid://pfvesxh5b4pd" path="res://src/assets/diario/CARTA_3 (3) (1).png" id="29_wjyal"]
+[ext_resource type="Texture2D" uid="uid://biy7tn2qer7bm" path="res://src/assets/puzzles/CARTA_3 (2).png" id="30_pagjm"]
+[ext_resource type="Texture2D" uid="uid://3ub8qpu4fdco" path="res://src/assets/puzzles/Placa de Pedra Antiga em Pixel Art (1).png" id="31_4u133"]
 [ext_resource type="Script" uid="uid://cawq46vjdf7hp" path="res://src/levels/level2/inscricao_parede.gd" id="30_w8mo3"]
 [ext_resource type="Script" uid="uid://gsljvtmm801n" path="res://puzzle_botoes.gd" id="32_4u133"]
 [ext_resource type="Script" uid="uid://bxmrbhrlvslvw" path="res://botao_puzzle.gd" id="33_3lcnu"]

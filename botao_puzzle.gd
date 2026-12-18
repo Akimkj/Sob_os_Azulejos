@@ -41,6 +41,8 @@ func _aplicar_feedback_visual() -> void:
 	else:
 		modulate = Color(0.6, 1.0, 0.9)
 
+	if puzzle != null and puzzle.has_method("registrar_botao"):
+		puzzle.registrar_botao(botao_id)
 func _tocar_som_indicativo() -> void:
 	if som_botao == null or som_botao.stream == null:
 		return
