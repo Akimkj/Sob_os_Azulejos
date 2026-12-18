@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AnaJansenStats" format=3 uid="uid://ddarr1fsquvre"]
+
+[ext_resource type="Script" uid="uid://bw3j268u04ydh" path="res://src/core/data/ana_jansen_stats.gd" id="1_mhy26"]
+
+[resource]
+script = ExtResource("1_mhy26")
+metadata/_custom_type_script = "uid://bw3j268u04ydh"

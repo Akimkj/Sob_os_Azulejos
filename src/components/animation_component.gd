@@ -5,9 +5,16 @@ extends Node
 
 var _last_direction: String = "down"
 
-func update(direction: Vector2, movement_state: String) -> void:
+
+func update(direction: Vector2, movement_state: String, speed_scale: float = 1.0) -> void:
 	var direction_name: String = _resolve_direction_name(direction)
 	sprite.play(movement_state + "_" + direction_name)
+	sprite.speed_scale = speed_scale
+
+
+func stop() -> void:
+	sprite.stop()
+
 
 func _resolve_direction_name(direction: Vector2) -> String:
 	if direction == Vector2.ZERO:
