@@ -11,6 +11,7 @@ var _input_direction: Vector2 = Vector2.ZERO
 var _is_running: bool = false
 var _is_reading: bool = false
 var _pending_ana_spawn_position: Variant = null
+var _has_triggered_ana_sighting: bool = false
 
 @onready var _movement_component: MovementComponent = $MovementComponent
 @onready var _stamina_component: StaminaComponent = $StaminaComponent
@@ -33,7 +34,8 @@ func _ready() -> void:
 	_hiding_detector.entered_hiding_zone.connect(_hide_component.register_spot)
 	_hiding_detector.exited_hiding_zone.connect(_hide_component.unregister_spot)
 	_hide_component.hide_state_changed.connect(_on_hide_state_changed)
-	
+
+
 func _physics_process(delta: float) -> void:
 	if _is_reading:
 		velocity = Vector2.ZERO
@@ -90,14 +92,16 @@ func _update_animation() -> void:
 
 func _on_document_interacted(_document_image: Texture2D = null, ana_spawn_position: Variant = null) -> void:
 	_is_reading = true
-	_pending_ana_spawn_position = ana_spawn_position
+	if not _has_triggered_ana_sighting:
+		_pending_ana_spawn_position = ana_spawn_position
 
 
 func _on_reading_screen_closed() -> void:
 	_is_reading = false
-	if _pending_ana_spawn_position != null:
+	if not _has_triggered_ana_sighting and _pending_ana_spawn_position != null:
+		_has_triggered_ana_sighting = true
 		EventBus.ana_jansen_first_sighting_triggered.emit(_pending_ana_spawn_position, self)
-		_pending_ana_spawn_position = null
+	_pending_ana_spawn_position = null
 
 
 func _on_hide_state_changed(is_hidden: bool) -> void:
@@ -114,13 +118,13 @@ func _on_stamina_component_stamina_depleted() -> void:
 
 func _on_stamina_component_stamina_restored() -> void:
 	stamina_restored.emit()
-	
+
+
 func _update_footsteps() -> void:
 	if _input_direction != Vector2.ZERO:
 		var novo_tempo: float = 0.26 if _is_running else 0.55
-		passos_audio.volume_db = -20.0 if _is_running else -20.0
+		passos_audio.volume_db = -20.0
 
-		# Se mudou entre andar e correr, atualiza o tempo imediatamente
 		if not is_equal_approx(passos_timer.wait_time, novo_tempo):
 			passos_timer.wait_time = novo_tempo
 			if not passos_timer.is_stopped():

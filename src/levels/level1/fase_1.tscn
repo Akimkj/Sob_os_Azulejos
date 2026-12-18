@@ -41,6 +41,7 @@
 [ext_resource type="Texture2D" uid="uid://d3woh63cs3i42" path="res://src/assets/tilesets/fase_1/telhados/telhado_simples.png" id="33_k53rx"]
 [ext_resource type="Texture2D" uid="uid://c1gkrr0b3u1tq" path="res://src/assets/tilesets/fase_1/fonte_ribeirao.png" id="38_k53rx"]
 [ext_resource type="PackedScene" uid="uid://bepcggcd3kqj0" path="res://src/ui/stamina_bar.tscn" id="39_2u8xm"]
+[ext_resource type="PackedScene" uid="uid://du0gpq5dsjxi8" path="res://src/ui/game_over/game_over_overlay.tscn" id="42_7yuoo"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_r4yda"]
 a = Vector2(-7, -12)
@@ -223,8 +224,8 @@ colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_e0qa4"]
 gradient = SubResource("Gradient_jwx34")
-width = 512
-height = 512
+width = 490
+height = 490
 fill = 1
 fill_from = Vector2(0.5235294, 0.5352941)
 fill_to = Vector2(0.5, 0)
@@ -255,7 +256,7 @@ texture = ExtResource("2_pgfg1")
 metadata/_edit_lock_ = true
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=979688683]
-color = Color(0.6182805, 0.6182805, 0.85122705, 1)
+color = Color(0.0020151916, 0.0020151916, 0.0020151916, 1)
 
 [node name="ColisaoCasarao" type="StaticBody2D" parent="." unique_id=1948962038]
 
@@ -646,8 +647,8 @@ limit_right = 2278
 limit_bottom = 108
 
 [node name="PointLight2D" type="PointLight2D" parent="ElementosYSort/Player" unique_id=223503848]
-position = Vector2(-6.1035156e-05, -2.500002)
-scale = Vector2(1.2646484, 1.1425781)
+position = Vector2(-2.4999657, 0)
+scale = Vector2(1.4538574, 1.2695313)
 texture = SubResource("GradientTexture2D_e0qa4")
 
 [node name="PassosAudio" type="AudioStreamPlayer" parent="ElementosYSort/Player" unique_id=967364397]
@@ -669,63 +670,51 @@ position = Vector2(-207.51724, -508.87585)
 gizmo_extents = 905.0
 
 [node name="Marker2D3" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="2" unique_id=1904622100]
-visible = false
 position = Vector2(-207, -225)
 rotation = -0.8848819
 gizmo_extents = 412.6
 
 [node name="Marker2D4" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="3" unique_id=18320293]
-visible = false
 position = Vector2(112, 36)
 gizmo_extents = 467.0
 
 [node name="Marker2D5" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="4" unique_id=1617621689]
-visible = false
 position = Vector2(579, 36)
 gizmo_extents = 1000.0
 
 [node name="Marker2D6" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="5" unique_id=2078086155]
-visible = false
 position = Vector2(578, -366)
 gizmo_extents = 1000.0
 
 [node name="Marker2D7" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="6" unique_id=1836939120]
-visible = false
 position = Vector2(1541, -366)
 gizmo_extents = 474.3
 
 [node name="Marker2D8" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="7" unique_id=1178487622]
-visible = false
 position = Vector2(1541, -772)
 gizmo_extents = 689.4
 
 [node name="Marker2D9" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="8" unique_id=566443543]
-visible = false
 position = Vector2(2145, -772)
 gizmo_extents = 689.4
 
 [node name="Marker2D10" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="9" unique_id=1566278599]
-visible = false
 position = Vector2(2145, -1186)
 gizmo_extents = 689.4
 
 [node name="Marker2D11" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="10" unique_id=1933692158]
-visible = false
 position = Vector2(1781.7725, -1186.2224)
 gizmo_extents = 689.4
 
 [node name="Marker2D12" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="11" unique_id=1211056434]
-visible = false
 position = Vector2(2144.9219, -1185.9856)
 gizmo_extents = 689.4
 
 [node name="Marker2D13" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="12" unique_id=1453816141]
-visible = false
 position = Vector2(2144.8367, -772.04944)
 gizmo_extents = 689.4
 
 [node name="Marker2D14" type="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="13" unique_id=1683285588]
-visible = false
 position = Vector2(1629, -772)
 rotation = 0.8552113
 gizmo_extents = 689.4
@@ -866,9 +855,10 @@ scale = Vector2(0.4, 0.4)
 text = "[F] PARA  INTERAGIR"
 horizontal_alignment = 1
 
-[node name="InteractableDocument2" parent="." unique_id=2069544852 instance=ExtResource("8_8hivq")]
+[node name="InteractableDocument2" parent="." unique_id=2069544852 node_paths=PackedStringArray("ana_spawn_point") instance=ExtResource("8_8hivq")]
 position = Vector2(513.9339, -772.2355)
 document_image = ExtResource("10_you8c")
+ana_spawn_point = NodePath("../ElementosYSort/AnaJansen/PatrolPoints/Marker2D15")
 
 [node name="Sprite2D" parent="InteractableDocument2" index="1" unique_id=1815295636]
 position = Vector2(4.533036, -49.88227)
@@ -946,28 +936,31 @@ text = "[F] PARA  INTERAGIR"
 horizontal_alignment = 1
 
 [node name="ClueDocument2" parent="." unique_id=716787153 instance=ExtResource("14_74nl7")]
-position = Vector2(1108, -1037)
+position = Vector2(992, -1037)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
 document_image = ExtResource("16_72ce5")
 clue_id = "bilhete_2"
 
-[node name="ClueDocument3" parent="." unique_id=1986391358 instance=ExtResource("14_74nl7")]
+[node name="ClueDocument3" parent="." unique_id=1986391358 node_paths=PackedStringArray("ana_spawn_point") instance=ExtResource("14_74nl7")]
 position = Vector2(2193, -14)
 scale = Vector2(0.1, 0.1)
 skew = 0.53232545
 document_image = ExtResource("17_lkr0w")
 clue_id = "bilhete_3"
+ana_spawn_point = NodePath("../ElementosYSort/AnaJansen/PatrolPoints/Marker2D24")
 
-[node name="ClueDocument4" parent="." unique_id=1917479980 instance=ExtResource("14_74nl7")]
+[node name="ClueDocument4" parent="." unique_id=1917479980 node_paths=PackedStringArray("ana_spawn_point") instance=ExtResource("14_74nl7")]
 position = Vector2(1891, -958)
 scale = Vector2(0.1, 0.1)
 skew = 0.35604715
 document_image = ExtResource("18_ld62o")
 clue_id = "bilhete_4"
+ana_spawn_point = NodePath("../ElementosYSort/AnaJansen/PatrolPoints/Marker2D7")
 
 [node name="KeyItem" parent="." unique_id=1572757645 instance=ExtResource("18_imhhc")]
 visible = false
+z_index = 4
 position = Vector2(-226.99998, 55.999992)
 scale = Vector2(0.1, 0.1)
 
@@ -1304,6 +1297,7 @@ texture = ExtResource("38_k53rx")
 position = Vector2(204, -715)
 
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=236272885]
+visible = false
 position = Vector2(563, 320)
 navigation_polygon = SubResource("NavigationPolygon_70kxm")
 
@@ -1320,6 +1314,8 @@ player = NodePath("../../ElementosYSort/Player")
 stream = ExtResource("15_wvges")
 volume_db = -5.136
 autoplay = true
+
+[node name="GameOverOverlay" parent="." unique_id=116663124 instance=ExtResource("42_7yuoo")]
 
 [editable path="ElementosYSort/AnaJansen"]
 [editable path="InteractableDocument"]

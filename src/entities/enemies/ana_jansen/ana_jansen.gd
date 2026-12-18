@@ -31,7 +31,7 @@ func _ready() -> void:
 
 func get_patrol_points() -> Array[Vector2]:
 	var points: Array[Vector2] = []
-	for marker in _patrol_points_root.get_children():
+	for marker: Node in _patrol_points_root.get_children():
 		if marker is Marker2D:
 			points.append(marker.global_position)
 	return points
@@ -54,8 +54,10 @@ func get_last_known_player_position() -> Vector2:
 func play_detection_cue() -> void:
 	_detection_sound.play()
 
+
 func stop_detection_cue() -> void:
 	_detection_sound.stop()
+
 
 func start_random_scream() -> void:
 	_random_scream.start()
@@ -98,4 +100,6 @@ func _on_player_caught(_player: Player) -> void:
 
 
 func _on_first_sighting_triggered(spawn_position: Vector2, target_player: Player) -> void:
+	if _is_active:
+		return
 	activate_at(spawn_position, target_player)

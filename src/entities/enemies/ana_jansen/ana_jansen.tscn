@@ -159,7 +159,7 @@ animations = [{
 size = Vector2(60, 50)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg0m5"]
-size = Vector2(145.45454, 116.31818)
+size = Vector2(119, 104.61363)
 
 [sub_resource type="Resource" id="Resource_wyuf7"]
 script = ExtResource("16_wsrs6")
@@ -215,7 +215,7 @@ unique_name_in_owner = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2023147605]
 scale = Vector2(0.3, 0.3)
 sprite_frames = SubResource("SpriteFrames_7devg")
-animation = &"move_up"
+animation = &"move_right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=128697424]
 unique_name_in_owner = true
@@ -224,10 +224,11 @@ shape = SubResource("RectangleShape2D_6vwqp")
 
 [node name="CatchComponent" type="Area2D" parent="." unique_id=28672115]
 unique_name_in_owner = true
+collision_mask = 2
 script = ExtResource("9_lgobv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CatchComponent" unique_id=723842856]
-position = Vector2(0.9090947, -4.5454545)
+position = Vector2(-5.500001, 1.3068175)
 shape = SubResource("RectangleShape2D_gg0m5")
 debug_color = Color(0.8325039, 0.30546412, 0.6287659, 0.41960785)
 
