@@ -23,7 +23,6 @@ offset_right = 920.0
 offset_bottom = 545.0
 
 [node name="botaoContinuar" type="Button" parent="." unique_id=1221289694]
-visible = false
 layout_mode = 0
 offset_left = 495.0
 offset_top = 576.0

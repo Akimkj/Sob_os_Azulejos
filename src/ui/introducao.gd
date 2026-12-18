@@ -32,7 +32,7 @@ func _ready() -> void:
 	texto_historia.text = historia_inicial
 	texto_historia.visible_characters = 0
 
-	botao_continuar.hide()
+	botao_continuar.show()
 	botao_continuar.pressed.connect(_on_botao_continuar_pressed)
 
 func _process(delta: float) -> void:
@@ -42,8 +42,6 @@ func _process(delta: float) -> void:
 		if tempo_acumulado >= velocidade:
 			texto_historia.visible_characters += 1
 			tempo_acumulado = 0.0
-	else:
-		botao_continuar.show()
 
 func _on_botao_continuar_pressed() -> void:
 	if etapa == 0:
@@ -51,6 +49,5 @@ func _on_botao_continuar_pressed() -> void:
 		texto_historia.text = historia_detetive
 		texto_historia.visible_characters = 0
 		tempo_acumulado = 0.0
-		botao_continuar.hide()
 	else:
-		get_tree().change_scene_to_file("res://src/levels/level1/fase_1.tscn")
+		GameManager.start_new_round()
