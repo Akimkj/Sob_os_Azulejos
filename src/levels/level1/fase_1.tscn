@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://uxthnwhxqf1e" path="res://src/entities/player/Player.tscn" id="1_fm7me"]
 [ext_resource type="Texture2D" uid="uid://beq5aw4alx5iu" path="res://src/assets/tilesets/fase_1/mapa_fase1.jpeg" id="2_pgfg1"]
 [ext_resource type="Texture2D" uid="uid://du7eoh4w5uxwn" path="res://src/assets/tilesets/fase_1/arvore_frente.png" id="3_jwx34"]
+[ext_resource type="AudioStream" uid="uid://ndhf8dd3vdfq" path="res://src/audios/Passos_Fase1.mp3" id="3_ylbsj"]
 [ext_resource type="Texture2D" uid="uid://b0ystqxcho22a" path="res://src/assets/tilesets/fase_1/arvore_frente2.png" id="4_sxdd7"]
 [ext_resource type="Texture2D" uid="uid://c47b7cuna7hee" path="res://src/assets/tilesets/fase_1/arvore_frente3.png" id="5_c04df"]
 [ext_resource type="Texture2D" uid="uid://deh1gyferkdva" path="res://src/assets/tilesets/fase_1/lampiao.png" id="6_t64nq"]
@@ -13,6 +14,20 @@
 [ext_resource type="Texture2D" uid="uid://t0q7c1h3c26o" path="res://src/assets/cartazes/cartaz_kylie_Gui/Desparecida (2) (1).png" id="10_you8c"]
 [ext_resource type="Texture2D" uid="uid://d1v7d3f3ne8as" path="res://src/assets/cartazes/cartaz_Ola_gostaria/Desparecida (5) (1).png" id="11_7xbxd"]
 [ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
+[ext_resource type="PackedScene" uid="uid://dvhcs375of1ft" path="res://ana_jansen.tscn" id="13_3j8bk"]
+[ext_resource type="AudioStream" uid="uid://bq1nrfwtx0t87" path="res://src/audios/Ambiente_Fase3.mp3" id="15_wvges"]
+[ext_resource type="AudioStream" uid="uid://cq55exfyepjng" path="res://src/audios/Som_agua_ribeirao.mp3" id="16_imhhc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
+size = Vector2(257, 176)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_pgfg1"]
+a = Vector2(-208, -282)
+b = Vector2(-194, 41)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_21wo2"]
+a = Vector2(-36, -12)
+b = Vector2(45, 32)
 [ext_resource type="Texture2D" uid="uid://cqtr3gpvctq8s" path="res://src/assets/cartazes/cartaz_Maria Joao/Desparecida (6) (1).png" id="12_72ce5"]
 [ext_resource type="PackedScene" uid="uid://bh2oydvek4sy4" path="res://src/entities/enemies/ana_jansen/ana_jansen.tscn" id="13_3j8bk"]
 [ext_resource type="PackedScene" uid="uid://cq66a6gujhfcm" path="res://src/entities/interactables/clue/clue_document.tscn" id="14_74nl7"]
@@ -647,6 +662,16 @@ position = Vector2(-6.1035156e-05, -2.500002)
 scale = Vector2(1.2646484, 1.1425781)
 texture = SubResource("GradientTexture2D_e0qa4")
 
+[node name="PassosAudio" type="AudioStreamPlayer" parent="ElementosYSort/Player" unique_id=306548615]
+stream = ExtResource("3_ylbsj")
+max_polyphony = 2
+
+[node name="PassosTimer" type="Timer" parent="ElementosYSort/Player" unique_id=1200040366]
+
+[node name="ArvoreFrente" type="Sprite2D" parent="." unique_id=15636891]
+z_index = 2
+position = Vector2(-45, -352)
+texture = ExtResource("3_jwx34")
 [node name="AnaJansen" parent="ElementosYSort" unique_id=478667534 instance=ExtResource("13_3j8bk")]
 position = Vector2(-843.51514, -1690.3782)
 
@@ -1307,6 +1332,19 @@ anchor_top = 0.071
 anchor_right = 0.95
 anchor_bottom = 0.7
 player = NodePath("../../ElementosYSort/Player")
+
+[node name="AmbienteNormalAudio" type="AudioStreamPlayer" parent="." unique_id=1374614424]
+stream = ExtResource("15_wvges")
+volume_db = -15.0
+autoplay = true
+
+[node name="FonteRibeiraoAudio" type="AudioStreamPlayer2D" parent="." unique_id=1320248411]
+position = Vector2(1900, -1025)
+rotation = -0.034906585
+stream = ExtResource("16_imhhc")
+volume_db = 17.558
+autoplay = true
+max_distance = 350.0
 
 [editable path="ElementosYSort/AnaJansen"]
 [editable path="InteractableDocument"]
