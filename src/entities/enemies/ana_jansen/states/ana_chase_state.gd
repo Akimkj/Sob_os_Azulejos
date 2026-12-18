@@ -16,3 +16,6 @@ func handle_event(event_name: StringName, payload: Variant) -> void:
 		_ana.set_last_known_player_position((payload as Player).global_position)
 	elif event_name == &"player_lost":
 		transition_requested.emit(&"AnaSearchState")
+
+func exit() -> void:
+	_ana.stop_detection_cue()

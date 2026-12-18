@@ -4,6 +4,7 @@ extends CharacterBody2D
 @export var stats: AnaJansenStats
 
 var _last_known_player_position: Vector2
+var _is_active: bool = false
 
 @onready var _state_machine: StateMachineComponent = %StateMachineComponent
 @onready var _perception: PerceptionComponent = %PerceptionComponent
@@ -12,6 +13,7 @@ var _last_known_player_position: Vector2
 @onready var _animation_component: AnimationComponent = %AnimationComponent
 @onready var _patrol_points_root: Node = %PatrolPoints
 @onready var _detection_sound: AudioStreamPlayer2D = %DetectionSound
+@onready var _random_scream: RandomSoundComponent = %RandomScreamComponent
 @onready var _collision_shape: CollisionShape2D = %CollisionShape2D
 
 
@@ -29,7 +31,7 @@ func _ready() -> void:
 
 func get_patrol_points() -> Array[Vector2]:
 	var points: Array[Vector2] = []
-	for marker in _patrol_points_root.get_children():
+	for marker: Node in _patrol_points_root.get_children():
 		if marker is Marker2D:
 			points.append(marker.global_position)
 	return points
@@ -53,10 +55,31 @@ func play_detection_cue() -> void:
 	_detection_sound.play()
 
 
+func stop_detection_cue() -> void:
+	_detection_sound.stop()
+
+
+func start_random_scream() -> void:
+	_random_scream.start()
+
+
+func stop_random_scream() -> void:
+	_random_scream.stop()
+
+
+func is_active() -> bool:
+	return _is_active
+
+
+func has_arrived_at_target() -> bool:
+	return _seek.has_arrived()
+
+
 func activate_at(spawn_position: Vector2, target_player: Player) -> void:
 	global_position = spawn_position
 	visible = true
 	_collision_shape.disabled = false
+	_is_active = true
 	_state_machine.set_physics_process(true)
 	_perception.monitoring = true
 	_catch.monitoring = true
@@ -77,7 +100,6 @@ func _on_player_caught(_player: Player) -> void:
 
 
 func _on_first_sighting_triggered(spawn_position: Vector2, target_player: Player) -> void:
+	if _is_active:
+		return
 	activate_at(spawn_position, target_player)
-	
-func has_arrived_at_target() -> bool:
-	return _seek.has_arrived()
