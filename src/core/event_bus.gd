@@ -7,3 +7,6 @@ signal reading_screen_closed
 signal ana_jansen_first_sighting_triggered(spawn_position: Vector2, target_player: Player)
 signal clue_found(clue_id: String)
 signal game_over_triggered
+signal game_state_changed(new_state: int)
+signal round_started(level_path: String)
+signal game_over_confirmed

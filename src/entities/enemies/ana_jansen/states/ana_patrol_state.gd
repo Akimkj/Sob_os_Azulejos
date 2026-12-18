@@ -9,6 +9,11 @@ func enter(_previous_state_name: StringName) -> void:
 	_ana = actor as AnaJansen
 	if _patrol_points.is_empty():
 		_patrol_points = _ana.get_patrol_points()
+	if _ana.is_active():
+		_ana.start_random_scream()
+
+func exit() -> void:
+	_ana.stop_random_scream()
 
 func physics_update(delta: float) -> void:
 	if _patrol_points.is_empty():
