@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4pdyrj2cc11k"
-path="res://.godot/imported/clue1.jpg-92ea23ce8c8cc94d1aa957332f34e974.ctex"
+uid="uid://d1v7d3f3ne8as"
+path="res://.godot/imported/Desparecida (5) (1).png-ddc4648e4192af90efa152782c1921d9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://src/assets/clues/clue1.jpg"
-dest_files=["res://.godot/imported/clue1.jpg-92ea23ce8c8cc94d1aa957332f34e974.ctex"]
+source_file="res://src/assets/cartazes/cartaz_Ola_gostaria/Desparecida (5) (1).png"
+dest_files=["res://.godot/imported/Desparecida (5) (1).png-ddc4648e4192af90efa152782c1921d9.ctex"]
 
 [params]
 
