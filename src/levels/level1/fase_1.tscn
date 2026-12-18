@@ -14,23 +14,10 @@
 [ext_resource type="Texture2D" uid="uid://t0q7c1h3c26o" path="res://src/assets/cartazes/cartaz_kylie_Gui/Desparecida (2) (1).png" id="10_you8c"]
 [ext_resource type="Texture2D" uid="uid://d1v7d3f3ne8as" path="res://src/assets/cartazes/cartaz_Ola_gostaria/Desparecida (5) (1).png" id="11_7xbxd"]
 [ext_resource type="Texture2D" uid="uid://ytr555h88opy" path="res://src/assets/cartazes/cartaz_Aghata_Nunes/Desparecida (3) (1).png" id="11_t4lav"]
-[ext_resource type="PackedScene" uid="uid://dvhcs375of1ft" path="res://ana_jansen.tscn" id="13_3j8bk"]
-[ext_resource type="AudioStream" uid="uid://bq1nrfwtx0t87" path="res://src/audios/Ambiente_Fase3.mp3" id="15_wvges"]
-[ext_resource type="AudioStream" uid="uid://cq55exfyepjng" path="res://src/audios/Som_agua_ribeirao.mp3" id="16_imhhc"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_e0qa4"]
-size = Vector2(257, 176)
-
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_pgfg1"]
-a = Vector2(-208, -282)
-b = Vector2(-194, 41)
-
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_21wo2"]
-a = Vector2(-36, -12)
-b = Vector2(45, 32)
 [ext_resource type="Texture2D" uid="uid://cqtr3gpvctq8s" path="res://src/assets/cartazes/cartaz_Maria Joao/Desparecida (6) (1).png" id="12_72ce5"]
 [ext_resource type="PackedScene" uid="uid://bh2oydvek4sy4" path="res://src/entities/enemies/ana_jansen/ana_jansen.tscn" id="13_3j8bk"]
 [ext_resource type="PackedScene" uid="uid://cq66a6gujhfcm" path="res://src/entities/interactables/clue/clue_document.tscn" id="14_74nl7"]
+[ext_resource type="AudioStream" uid="uid://bq1nrfwtx0t87" path="res://src/audios/Ambiente_Fase3.mp3" id="15_wvges"]
 [ext_resource type="Texture2D" uid="uid://bku835ewaimmi" path="res://src/assets/clues/Carta_2 (1).png" id="16_72ce5"]
 [ext_resource type="Texture2D" uid="uid://cjecslu452yvd" path="res://src/assets/clues/CARTA_3 (1) (1).png" id="17_lkr0w"]
 [ext_resource type="PackedScene" uid="uid://jx63ma5svvxx" path="res://src/entities/key/key_item.tscn" id="18_imhhc"]
@@ -423,6 +410,7 @@ position = Vector2(1900, -1012.5)
 shape = SubResource("RectangleShape2D_atqbx")
 
 [node name="colisaoCadeiras" type="StaticBody2D" parent="." unique_id=452747679]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="colisaoCadeiras" unique_id=513686673]
 position = Vector2(-32, 30)
@@ -662,27 +650,22 @@ position = Vector2(-6.1035156e-05, -2.500002)
 scale = Vector2(1.2646484, 1.1425781)
 texture = SubResource("GradientTexture2D_e0qa4")
 
-[node name="PassosAudio" type="AudioStreamPlayer" parent="ElementosYSort/Player" unique_id=306548615]
+[node name="PassosAudio" type="AudioStreamPlayer" parent="ElementosYSort/Player" unique_id=967364397]
 stream = ExtResource("3_ylbsj")
-max_polyphony = 2
+volume_db = 1.351
+pitch_scale = 1.1
 
-[node name="PassosTimer" type="Timer" parent="ElementosYSort/Player" unique_id=1200040366]
+[node name="PassosTimer" type="Timer" parent="ElementosYSort/Player" unique_id=1974173357]
 
-[node name="ArvoreFrente" type="Sprite2D" parent="." unique_id=15636891]
-z_index = 2
-position = Vector2(-45, -352)
-texture = ExtResource("3_jwx34")
 [node name="AnaJansen" parent="ElementosYSort" unique_id=478667534 instance=ExtResource("13_3j8bk")]
 position = Vector2(-843.51514, -1690.3782)
 
 [node name="Marker2D" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="0" unique_id=1870751388]
-visible = false
-position = Vector2(204, -716)
+position = Vector2(-207.32355, -715.98334)
 gizmo_extents = 665.4
 
 [node name="Marker2D2" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="1" unique_id=198501615]
-visible = false
-position = Vector2(-207, -716)
+position = Vector2(-207.51724, -508.87585)
 gizmo_extents = 905.0
 
 [node name="Marker2D3" parent="ElementosYSort/AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="2" unique_id=1904622100]
@@ -811,7 +794,7 @@ gizmo_extents = 1000.0
 position = Vector2(204, -715)
 gizmo_extents = 1000.0
 
-[node name="AnimatedSprite2D" parent="ElementosYSort/AnaJansen" index="4" unique_id=2023147605]
+[node name="AnimatedSprite2D" parent="ElementosYSort/AnaJansen" index="3" unique_id=2023147605]
 animation = &"move_left"
 
 [node name="InteractableDocument" parent="." unique_id=35451708 instance=ExtResource("8_8hivq")]
@@ -1333,18 +1316,10 @@ anchor_right = 0.95
 anchor_bottom = 0.7
 player = NodePath("../../ElementosYSort/Player")
 
-[node name="AmbienteNormalAudio" type="AudioStreamPlayer" parent="." unique_id=1374614424]
+[node name="AmbienteNormalAudio" type="AudioStreamPlayer" parent="." unique_id=1445985126]
 stream = ExtResource("15_wvges")
-volume_db = -15.0
+volume_db = -5.136
 autoplay = true
-
-[node name="FonteRibeiraoAudio" type="AudioStreamPlayer2D" parent="." unique_id=1320248411]
-position = Vector2(1900, -1025)
-rotation = -0.034906585
-stream = ExtResource("16_imhhc")
-volume_db = 17.558
-autoplay = true
-max_distance = 350.0
 
 [editable path="ElementosYSort/AnaJansen"]
 [editable path="InteractableDocument"]
