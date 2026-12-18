@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cq66a6gujhfcm"]
+
+[ext_resource type="Script" uid="uid://gusa7a0ql687" path="res://src/components/interactable_component.gd" id="1_nblgi"]
+[ext_resource type="Texture2D" uid="uid://dou2dwflngi84" path="res://src/assets/clues/CARTA_1 (1) (1).png" id="2_ksx2f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21wo2"]
+size = Vector2(1.0999985, 1.750001)
+
+[node name="ClueDocument" type="Area2D" unique_id=9341352]
+script = ExtResource("1_nblgi")
+document_image = ExtResource("2_ksx2f")
+clue_id = "bilhete_1"
+metadata/_edit_vertical_guides_ = [-506.0]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=807743717]
+position = Vector2(118, 162.00002)
+scale = Vector2(5, 5)
+shape = SubResource("RectangleShape2D_21wo2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=53699680]
+position = Vector2(118, 162)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_ksx2f")

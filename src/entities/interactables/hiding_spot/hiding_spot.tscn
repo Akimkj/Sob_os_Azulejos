@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b8le2l88dcq6g" path="res://src/assets/esconderijos/barril_esconderijo.png" id="2_6ynmx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_78l16"]
-size = Vector2(52, 74)
+size = Vector2(45, 63)
 
 [node name="HidingSpot" type="Area2D" unique_id=1666431562]
 collision_layer = 16
@@ -12,11 +12,11 @@ collision_mask = 0
 script = ExtResource("1_286m2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=531964437]
-position = Vector2(7, 9)
+position = Vector2(1.5, 14.5)
 shape = SubResource("RectangleShape2D_78l16")
 debug_color = Color(0, 0.64705884, 0.21960784, 0.54901963)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1967715645]
-position = Vector2(7.062498, 7.7500033)
-scale = Vector2(0.04388428, 0.043212887)
+position = Vector2(1.0624957, 12.5)
+scale = Vector2(0.038024902, 0.03857422)
 texture = ExtResource("2_6ynmx")

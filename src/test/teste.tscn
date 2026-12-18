@@ -1,19 +1,49 @@
 [gd_scene format=3 uid="uid://bvcg654p1oucj"]
 
+[ext_resource type="Script" uid="uid://dv0tloutsh8dn" path="res://src/test/teste.gd" id="1_c53rj"]
 [ext_resource type="PackedScene" uid="uid://2y6ph4uxlnyy" path="res://src/entities/interactables/document/interactable_document.tscn" id="1_gp0ds"]
 [ext_resource type="PackedScene" uid="uid://uxthnwhxqf1e" path="res://src/entities/player/Player.tscn" id="2_xwpdt"]
 [ext_resource type="PackedScene" uid="uid://bia1tkmjwflv3" path="res://src/entities/interactables/hiding_spot/hiding_spot.tscn" id="3_xwpdt"]
+[ext_resource type="PackedScene" uid="uid://bh2oydvek4sy4" path="res://src/entities/enemies/ana_jansen/ana_jansen.tscn" id="5_h35yt"]
 
 [node name="Teste" type="Node2D" unique_id=1029736661]
+script = ExtResource("1_c53rj")
 
 [node name="InteractableDocument" parent="." unique_id=35451708 instance=ExtResource("1_gp0ds")]
 position = Vector2(426, 136)
 
 [node name="Player" parent="." unique_id=566876542 instance=ExtResource("2_xwpdt")]
-position = Vector2(28, 26)
+z_index = 1
+position = Vector2(120, 452)
+scale = Vector2(0.6, 0.6)
 
 [node name="HidingSpot" parent="." unique_id=1666431562 instance=ExtResource("3_xwpdt")]
-position = Vector2(258, 257)
+position = Vector2(853, 489)
 
 [node name="HidingSpot2" parent="." unique_id=1087323652 instance=ExtResource("3_xwpdt")]
-position = Vector2(258, 257)
+position = Vector2(179, 184)
+
+[node name="AnaJansen" parent="." unique_id=478667534 instance=ExtResource("5_h35yt")]
+position = Vector2(967, 327)
+
+[node name="Marker2D" parent="AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="0" unique_id=1870751388]
+position = Vector2(114, 89)
+gizmo_extents = 748.1
+
+[node name="Marker2D2" parent="AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="1" unique_id=198501615]
+position = Vector2(116, 594)
+gizmo_extents = 724.3
+
+[node name="Marker2D3" parent="AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="2" unique_id=1904622100]
+position = Vector2(967, 595)
+gizmo_extents = 521.9
+
+[node name="Marker2D4" parent="AnaJansen/PatrolPoints" parent_id_path=PackedInt32Array(478667534, 834425750) index="3" unique_id=18320293]
+position = Vector2(967, 88)
+gizmo_extents = 533.8
+
+[node name="AnaSpawnPoint" type="Marker2D" parent="." unique_id=354395631]
+position = Vector2(968, 88)
+gizmo_extents = 1000.0
+
+[editable path="AnaJansen"]
