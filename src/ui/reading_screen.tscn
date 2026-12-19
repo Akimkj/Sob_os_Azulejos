@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ckyrynesp2ujy"]
 
 [ext_resource type="Script" uid="uid://c4ou1yws2oay3" path="res://src/ui/reading_screen.gd" id="1_820py"]
+[ext_resource type="AudioStream" uid="uid://cfashk1k42ih2" path="res://src/audios/papel_audio_[cut_2sec].mp3" id="2_g54m8"]
 
 [node name="ReadingScreen" type="CanvasLayer" unique_id=2093918404 node_paths=PackedStringArray("image_rect")]
 script = ExtResource("1_820py")
@@ -47,3 +48,6 @@ grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 1
 stretch_mode = 5
+
+[node name="PapelAudio" type="AudioStreamPlayer" parent="." unique_id=1413045763]
+stream = ExtResource("2_g54m8")

@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://du0gpq5dsjxi8"]
+
+[ext_resource type="Script" uid="uid://ne4h3v8qi6fs" path="res://src/ui/game_over/game_over_overlay.gd" id="1_hq4mk"]
+[ext_resource type="AudioStream" uid="uid://cqlqu2watlots" path="res://src/audios/gritos_ana_jansen.mp3" id="1_tqwn1"]
+[ext_resource type="Texture2D" uid="uid://5fs2mgqcufgn" path="res://src/assets/game_over/tela_game_over.jpeg" id="2_5fatw"]
+
+[node name="GameOverOverlay" type="CanvasLayer" unique_id=116663124]
+script = ExtResource("1_hq4mk")
+
+[node name="RootControl" type="Control" parent="." unique_id=2135080715]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackGround" type="ColorRect" parent="RootControl" unique_id=461720194]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.019607844, 0.02745098, 0.050980393, 0.9411765)
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="RootControl" unique_id=1305869340]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ArtworkRect" type="TextureRect" parent="RootControl/AspectRatioContainer" unique_id=174003488]
+layout_mode = 2
+texture = ExtResource("2_5fatw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ScreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1665758460]
+stream = ExtResource("1_tqwn1")
